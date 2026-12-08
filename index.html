@@ -138,6 +138,19 @@ body.on-sub .home{display:none}
 .cert-grid img{width:100%;height:auto;border-radius:10px;box-shadow:0 14px 34px rgba(28,33,48,.22);display:block}
 .cert-grid figcaption{font-size:14px;color:var(--mute);margin-top:8px}
 </style>
+<style id="lb-css">
+.cert-grid img{cursor:zoom-in;transition:transform .2s}.cert-grid img:hover{transform:translateY(-3px)}
+.cert-grid button.zoom{all:unset;display:block;cursor:zoom-in;border-radius:10px}.cert-grid button.zoom:focus-visible{outline:3px solid var(--coral);outline-offset:4px}
+#lb{position:fixed;inset:0;z-index:1000;background:rgba(12,14,20,.94);display:none;flex-direction:column;align-items:center;justify-content:center;padding:56px 12px 64px;touch-action:pan-y pinch-zoom}
+#lb.open{display:flex}
+#lb img{max-width:min(96vw,1400px);max-height:calc(100vh - 140px);width:auto;height:auto;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.5);user-select:none;-webkit-user-drag:none}
+#lb .cap{color:#e6e8ee;font:500 15px/1.4 Figtree,system-ui,sans-serif;margin-top:14px;text-align:center}
+#lb button{position:absolute;border:0;background:rgba(255,255,255,.12);color:#fff;width:48px;height:48px;border-radius:50%;font-size:26px;line-height:48px;text-align:center;cursor:pointer;padding:0}
+#lb button:hover,#lb button:focus-visible{background:rgba(255,255,255,.25);outline:none}
+#lb .x{top:12px;right:12px}#lb .pv{left:12px;top:50%;transform:translateY(-50%)}#lb .nx{right:12px;top:50%;transform:translateY(-50%)}
+@media (max-width:640px){#lb .pv,#lb .nx{top:auto;bottom:10px;transform:none}#lb .pv{left:calc(50% - 60px)}#lb .nx{right:calc(50% - 60px)}}
+body.lb-on{overflow:hidden}
+</style>
 </head>
 <body>
 <div class="draft">Wersja robocza do akceptacji. Nazwa marki, ceny, terminy i dane kontaktowe oznaczone „do ustalenia” czekają na uzupełnienie.</div>
@@ -275,7 +288,7 @@ body.on-sub .home{display:none}
     <p>Po zaliczeniu szkolenia dostajesz mailem certyfikat ukończenia w PDF. Jest na nim Twoje imię i nazwisko, nazwa i kod szkolenia, liczba godzin, termin, nazwisko prowadzącej i numer certyfikatu.</p>
     <p>Kod QR w rogu prowadzi do naszej strony. Tam pracodawca albo klientka sprawdzi w kilka sekund, że certyfikat jest prawdziwy. Wystarczy zeskanować kod albo wpisać numer.</p>
     <p>Certyfikaty wydajemy tylko online. Wersji drukowanych nie ma, a PDF możesz wydrukować sama, jeśli chcesz go powiesić w gabinecie.</p>
-<p>Poniżej 7 wzorów wyglądu. Ostateczny wybierze prowadząca, a do tego czasu wysyłamy certyfikaty we wzorze 1.</p>
+<p>Poniżej 7 wzorów wyglądu. Ostateczny wybierze prowadząca, a do tego czasu wysyłamy certyfikaty we wzorze 1. Kliknij wzór, żeby go powiększyć.</p>
     <div class="cert-grid">
       <figure><img src="certyfikaty/certyfikat-wzor-1-szklo.webp" alt="Wzór certyfikatu ukończenia szkolenia, wariant Szkło" loading="lazy" width="1400" height="990"><figcaption>Wzór 1: Szkło</figcaption></figure>
       <figure><img src="certyfikaty/certyfikat-wzor-2-porcelana.webp" alt="Wzór certyfikatu ukończenia szkolenia, wariant Porcelana" loading="lazy" width="1400" height="990"><figcaption>Wzór 2: Porcelana</figcaption></figure>
@@ -384,5 +397,17 @@ addEventListener('hashchange',route);route();
 mode();who();
 }
 </script>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Podgląd certyfikatu"><button class="x" type="button" aria-label="Zamknij">×</button><button class="pv" type="button" aria-label="Poprzedni wzór">‹</button><img alt=""><div class="cap"></div><button class="nx" type="button" aria-label="Następny wzór">›</button></div>
+<script id="lb-js">(()=>{const imgs=[...document.querySelectorAll('.cert-grid img')];if(!imgs.length)return;
+const lb=document.getElementById('lb'),im=lb.querySelector('img'),cap=lb.querySelector('.cap');let i=0,last=null,sx=null;
+imgs.forEach((g,k)=>{const b=document.createElement('button');b.type='button';b.className='zoom';b.setAttribute('aria-label','Powiększ: '+(g.closest('figure').querySelector('figcaption')||{}).textContent);g.replaceWith(b);b.appendChild(g);b.addEventListener('click',()=>{last=b;show(k)})});
+const show=k=>{i=(k+imgs.length)%imgs.length;const g=imgs[i];im.src=g.currentSrc||g.src;im.alt=g.alt;const f=g.closest('figure').querySelector('figcaption');cap.textContent=(f?f.textContent:'')+'  ·  '+(i+1)+' / '+imgs.length;if(!lb.classList.contains('open')){lb.classList.add('open');document.body.classList.add('lb-on');lb.querySelector('.x').focus()}};
+const close=()=>{lb.classList.remove('open');document.body.classList.remove('lb-on');if(last)last.focus()};
+lb.querySelector('.x').onclick=close;lb.querySelector('.pv').onclick=e=>{e.stopPropagation();show(i-1)};lb.querySelector('.nx').onclick=e=>{e.stopPropagation();show(i+1)};
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();else if(e.key==='ArrowLeft')show(i-1);else if(e.key==='ArrowRight')show(i+1)});
+lb.addEventListener('touchstart',e=>{sx=e.touches.length===1?e.touches[0].clientX:null},{passive:true});
+lb.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>50)show(i+(dx<0?1:-1))},{passive:true});
+})();</script>
 </body>
 </html>
