@@ -186,7 +186,7 @@ body.on-sub .home{display:none}
 
 <section class="home band" id="szkolenia"><div class="wrap">
   <h2>Szkolenia</h2>
-  <p class="lead">Każde szkolenie łączy teorię z praktyką i kończy się zaświadczeniem o ukończeniu. Kliknij szkolenie, żeby zobaczyć program i harmonogram. Przed szkoleniem możesz przejść <a href="kurs/" target="_blank" rel="noopener">kurs przygotowawczy online</a>.</p>
+  <p class="lead">Każde szkolenie łączy teorię z praktyką i kończy się zaświadczeniem o ukończeniu. Kliknij szkolenie, żeby zobaczyć program i harmonogram. Przed szkoleniem możesz przejść <a href="kurs/">kurs przygotowawczy online</a>.</p>
   <div class="filters" role="group" aria-label="Filtr szkoleń" id="filters"></div>
   <div class="grid" id="cards"></div>
 </div></section>
@@ -332,7 +332,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const sub=t=>`<a class="back" href="#szkolenia">← Wszystkie szkolenia</a>
 <div class="subvis" style="background-image:url(${IMG[(t.cat==='laser'||t.cat==='sprzet')?(t.id.startsWith('dep')?'dep-sub':t.id):t.cat]}),linear-gradient(135deg,#5d6577,#c9ccd6)"></div>
 <div class="subhead"><div><span class="tag">${esc(t.tag)} · ${esc(t.sub)}</span><h1>${esc(t.name)}</h1><p class="lead">${esc(t.opis)}</p>
-<div class="cta" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px"><a class="btn" href="#zapisy" data-pick="${t.id}">${paid(t)?'Zapisz się i zapłać':'Zapytaj o termin'}</a><a class="btn ghost" href="${COURSE}" target="_blank" rel="noopener">Kurs przygotowawczy online</a></div></div>
+<div class="cta" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px"><a class="btn" href="#zapisy" data-pick="${t.id}">${paid(t)?'Zapisz się i zapłać':'Zapytaj o termin'}</a><a class="btn ghost" href="${COURSE}">Kurs przygotowawczy online</a></div></div>
 <dl class="kv"><div><dt>Cena</dt><dd>${priceHtml(t)}</dd></div><div><dt>Czas</dt><dd>${esc(t.time)}</dd></div><div><dt>Forma</dt><dd>${esc(t.form)}</dd></div><div><dt>Dla kogo</dt><dd>${esc(t.who)}</dd></div><div><dt>Wymagania</dt><dd>${esc(t.req)}</dd></div><div><dt>Praktyka</dt><dd>${esc(t.practice)}</dd></div>${t.variants?`<div><dt>Warianty</dt><dd>${esc(t.variants)}</dd></div>`:''}<div><dt>Miejsce</dt><dd>${t.id==='obs'?'u Was w gabinecie lub w Bielsku-Białej':'ul. Broniewskiego 39, Bielsko-Biała'}</dd></div></dl></div>
 <div class="subgrid"><div><h2>Po szkoleniu potrafisz</h2><ul class="ef">${t.ef.map(e=>`<li>${esc(e[0].toUpperCase()+e.slice(1))}</li>`).join('')}</ul>
 <p class="cert">Szkolenie kończy się zaświadczeniem o ukończeniu, z listą efektów i liczbą godzin. Warunki: pełna obecność, test i zaliczone zadanie praktyczne. Zaświadczenie nie nadaje uprawnień zawodowych. Uczestnik odpowiada za stosowanie urządzeń zgodnie z instrukcją producenta i przepisami.</p></div>
