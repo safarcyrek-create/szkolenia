@@ -199,12 +199,23 @@ body.on-sub .home{display:none}
       <thead><tr><th>Urządzenie</th><th>Czas</th><th class="num">Cena</th></tr></thead>
       <tbody id="ptable"></tbody>
     </table></div>
-    <p class="note" style="margin-top:12px">Ceny są cenami końcowymi, sprzedawca jest zwolniony z VAT. Ceny pakietów i promocji: do ustalenia.</p>
+    <h3 style="margin-top:28px">Rabat grupowy</h3>
+    <p class="note" style="margin:6px 0 10px">Przyjeżdżacie razem, płacicie mniej. Rabat liczymy od ceny za osobę i dotyczy każdego szkolenia ze stałą ceną.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Ile osób</th><th>Rabat</th><th class="num">Za osobę (szkolenie ze sprzętu)</th></tr></thead>
+      <tbody id="gtable"></tbody>
+    </table></div>
+    <p class="note" style="margin-top:12px">Rezerwujesz miejsce zadatkiem 20%, płatnym online przy zapisie. Resztę płacisz najpóźniej w dniu szkolenia. Jeśli zrezygnujesz, zadatek przepada. Jeśli to my odwołamy szkolenie, oddajemy całą wpłatę. Szczegóły w <a href="#regulamin">regulaminie</a>.</p>
+    <p class="note">Ceny są cenami końcowymi, sprzedawca jest zwolniony z VAT. Rabat za pakiet kilku szkoleń: do ustalenia.</p>
   </div>
   <div class="calc">
     <h3>Złóż swój pakiet</h3>
     <div class="checks" id="calc"></div>
+    <label class="f" style="margin:4px 0 14px">Ile osób przyjedzie
+      <select id="ppl"><option value="1">1 osoba</option><option value="2">2 osoby (−10%)</option><option value="3">3 osoby (−25%)</option><option value="4">4 osoby (−25%)</option><option value="5">5 osób (−25%)</option><option value="6">6 osób (−25%)</option></select>
+    </label>
     <div class="total"><span id="tlabel">Wybierz szkolenia</span><b id="tsum">0 zł</b></div>
+    <p class="note" id="tdep" style="margin-top:8px"></p>
     <p class="note" id="tsave" style="margin-top:8px"></p>
     <button class="btn" type="button" id="calcgo" style="width:100%;margin-top:8px">Zapisz się na wybrane</button>
   </div>
@@ -224,7 +235,7 @@ body.on-sub .home{display:none}
 <section class="band" id="zapisy"><div class="wrap two">
   <div>
     <h2>Zapisy</h2>
-    <p class="lead">Wybierz szkolenie. Jeśli ma stałą cenę, po wysłaniu formularza przejdziesz do płatności (karta, BLIK, przelew). Przy pozostałych oddzwonimy i ustalimy termin i cenę.</p>
+    <p class="lead">Wybierz szkolenie. Jeśli ma stałą cenę, po wysłaniu formularza zapłacisz zadatek 20% (karta, BLIK, przelew), a resztę w dniu szkolenia. Przy pozostałych oddzwonimy i ustalimy termin i cenę.</p>
     <p class="note">NIP jest po to, żeby od razu wystawić fakturę na firmę. Fakturę wystawia Monta Andrzej Cyrek (bez VAT). Rezygnacja i zmiana terminu według <a href="#regulamin">regulaminu szkoleń</a>.</p>
   </div>
   <div id="formbox">
@@ -261,12 +272,12 @@ body.on-sub .home{display:none}
   <details class="reg"><summary>Pokaż pełną treść regulaminu</summary>
   <ol class="regl">
    <li><b>Organizator.</b> Organizatorem szkoleń i sprzedawcą jest Monta - Andrzej Cyrek, ul. Henryka Sienkiewicza 20, 32-400 Myślenice, NIP 6811788025, REGON 120727249. Szkolenia stacjonarne odbywają się przy ul. Broniewskiego 39 w Bielsku-Białej. Szkolenie z obsługi klienta odbywa się w gabinecie zamawiającego.</li>
-   <li><b>Zapisy.</b> Zapis następuje przez formularz na stronie, telefonicznie lub e-mailem. Przy szkoleniach z płatnością online umowa zostaje zawarta z chwilą zaksięgowania płatności i wysłania potwierdzenia e-mailem. Przy szkoleniach wycenianych indywidualnie umowa zostaje zawarta po akceptacji wyceny i terminu przez obie strony.</li>
-   <li><b>Ceny i płatności.</b> Ceny podane na stronie są cenami końcowymi. Sprzedawca jest zwolniony z VAT, więc do ceny nie dolicza się podatku VAT. Płatność online obsługuje operator płatności (do ustalenia). Szkolenia wyceniane indywidualnie opłaca się przelewem na podstawie faktury proforma, w terminie do ustalenia.</li>
+   <li><b>Zapisy.</b> Zapis następuje przez formularz na stronie, telefonicznie lub e-mailem. Przy szkoleniach ze stałą ceną umowa zostaje zawarta z chwilą zaksięgowania zadatku i wysłania potwierdzenia e-mailem. Przy szkoleniach wycenianych indywidualnie umowa zostaje zawarta po akceptacji wyceny i terminu przez obie strony.</li>
+   <li><b>Ceny i płatności.</b> Ceny podane na stronie są cenami końcowymi. Sprzedawca jest zwolniony z VAT, więc do ceny nie dolicza się podatku VAT. Przy zapisie kilku osób na to samo szkolenie obowiązuje rabat grupowy od ceny za osobę: 2 osoby po 10%, 3 osoby i więcej po 25%. Przy zapisie uczestnik wpłaca zadatek w wysokości 20% ceny w rozumieniu art. 394 Kodeksu cywilnego, a pozostałą kwotę najpóźniej w dniu szkolenia. Zadatek zalicza się na poczet ceny. Płatność online obsługuje operator płatności (do ustalenia). Szkolenia wyceniane indywidualnie opłaca się przelewem na podstawie faktury proforma, w terminie do ustalenia.</li>
    <li><b>Faktury.</b> Faktura jest wystawiana na dane podane w formularzu. Faktury dla firm są wystawiane zgodnie z obowiązującymi przepisami, w tym przez Krajowy System e-Faktur, gdy obowiązek ten obejmuje sprzedawcę.</li>
-   <li><b>Rezygnacja i zmiana terminu.</b> Rezygnacja zgłoszona e-mailem najpóźniej do ustalenia dni przed szkoleniem daje prawo do zwrotu całej wpłaty. Przy późniejszej rezygnacji uczestnik może bezpłatnie przenieść udział na inny termin lub wskazać inną osobę na swoje miejsce. Nieobecność na szkoleniu bez wcześniejszej rezygnacji nie uprawnia do zwrotu.</li>
-   <li><b>Prawa konsumenta.</b> Osoba prywatna, która zawarła umowę przez internet, może od niej odstąpić w ciągu 14 dni bez podania przyczyny. Jeśli zażąda rozpoczęcia szkolenia przed upływem tego terminu, a szkolenie zostanie w pełni przeprowadzone, prawo odstąpienia wygasa, o czym zostanie poinformowana przed zapisem. Zapis ten nie dotyczy osób kupujących w ramach działalności gospodarczej o charakterze zawodowym.</li>
-   <li><b>Odwołanie szkolenia przez organizatora.</b> Organizator może odwołać szkolenie z ważnych przyczyn, w tym przy zbyt małej liczbie uczestników (minimum do ustalenia). Uczestnik wybiera wtedy nowy termin albo otrzymuje zwrot całej wpłaty w ciągu 14 dni.</li>
+   <li><b>Rezygnacja i zmiana terminu.</b> Jeśli uczestnik zrezygnuje ze szkolenia lub nie przyjdzie z przyczyn, za które odpowiada, zadatek nie podlega zwrotowi. Uczestnik może zamiast tego wskazać inną osobę na swoje miejsce.</li>
+   <li><b>Prawa konsumenta.</b> Osoba prywatna, która zawarła umowę przez internet, może od niej odstąpić w ciągu 14 dni bez podania przyczyny. Jeśli zażąda rozpoczęcia szkolenia przed upływem tego terminu, a szkolenie zostanie w pełni przeprowadzone, prawo odstąpienia wygasa, o czym zostanie poinformowana przed zapisem. Przy odstąpieniu w tym terminie zadatek jest zwracany w całości. Zapis ten nie dotyczy osób kupujących w ramach działalności gospodarczej o charakterze zawodowym.</li>
+   <li><b>Odwołanie szkolenia przez organizatora.</b> Organizator może odwołać szkolenie z ważnych przyczyn, w tym przy zbyt małej liczbie uczestników (minimum do ustalenia). Uczestnik wybiera wtedy nowy termin albo otrzymuje zwrot całej wpłaty, w tym zadatku, w ciągu 14 dni.</li>
    <li><b>Przebieg szkolenia.</b> Uczestnik przestrzega zasad bezpieczeństwa i poleceń prowadzącego podczas części praktycznej. Materiały szkoleniowe służą wyłącznie do użytku własnego uczestnika.</li>
    <li><b>Reklamacje.</b> Reklamacje można składać e-mailem (adres do ustalenia). Organizator odpowiada w ciągu 14 dni.</li>
    <li><b>Dane osobowe.</b> Administratorem danych osobowych jest Monta - Andrzej Cyrek. Dane są przetwarzane w celu obsługi zapisu, przeprowadzenia szkolenia i wystawienia faktury. Szczegóły opisuje polityka prywatności.</li>
@@ -299,20 +310,25 @@ const dev=T.filter(paid);
 $('#ptable').innerHTML=dev.map(t=>`<tr><td>${t.name}</td><td>${t.time}</td><td class="num">${t.price} zł</td></tr>`).join('');
 $('#calc').innerHTML=dev.map(t=>`<label><input type="checkbox" value="${t.id}" id="c-${t.id}"> ${t.name}</label>`).join('');
 const PR=1800;const pack=n=>n*PR;
-const calc=()=>{const sel=[...document.querySelectorAll('#calc input:checked')];const n=sel.length;const p=pack(n);
- $('#tlabel').textContent=n===0?'Wybierz szkolenia':n===1?'1 szkolenie':`Pakiet ${n} szkoleń`;
- $('#tsum').textContent=p+' zł';
- $('#tsave').textContent=n>1?'Cena przed rabatem pakietowym. Rabat za pakiet: do ustalenia.':'';return sel.map(i=>i.value)};
-$('#calc').addEventListener('change',calc);calc();
+const disc=n=>n>=3?.25:n===2?.1:0;const grp=(base,n)=>Math.round(base*(1-disc(n)))*n;const dep=x=>Math.round(x*.2);
+const os=n=>n===1?'1 osoba':n<5?n+' osoby':n+' osób';const zl=x=>x.toLocaleString('pl-PL')+' zł';
+$('#gtable').innerHTML=[[1,'1 osoba'],[2,'2 osoby'],[3,'3 osoby i więcej']].map(([n,l])=>`<tr><td>${l}</td><td>${disc(n)?'−'+disc(n)*100+'%':'bez rabatu'}</td><td class="num">${zl(Math.round(PR*(1-disc(n))))}</td></tr>`).join('');
+const calc=()=>{const sel=[...document.querySelectorAll('#calc input:checked')];const n=sel.length;const k=+$('#ppl').value;const p=grp(pack(n),k);
+ $('#tlabel').textContent=n===0?'Wybierz szkolenia':(n===1?'1 szkolenie':`${n} szkolenia`)+(k>1?`, ${os(k)}`:'');
+ $('#tsum').textContent=zl(p);
+ $('#tdep').textContent=n?`Zadatek przy zapisie: ${zl(dep(p))}. Reszta, ${zl(p-dep(p))}, w dniu szkolenia.`:'';
+ $('#tsave').textContent=n>1?'Rabat za pakiet kilku szkoleń: do ustalenia.':'';return sel.map(i=>i.value)};
+$('#calc').addEventListener('change',calc);$('#ppl').addEventListener('change',()=>{calc();$('#count').value=$('#ppl').value;mode()});calc();
 const sel=$('#training');
 sel.innerHTML=T.map(t=>`<option value="${t.id}">${t.name}${paid(t)?' – '+t.price+' zł':''}</option>`).join('')+'<option value="pakiet">Pakiet szkoleń ze sprzętu</option>';
 let packSel=[];
-const mode=()=>{const v=sel.value;const t=T.find(x=>x.id===v);let txt,btn;
- if(v==='pakiet'){const p=pack(packSel.length);txt=packSel.length?`Pakiet: ${packSel.map(id=>T.find(x=>x.id===id).name).join(', ')}. Do zapłaty ${p} zł online po wysłaniu (przed rabatem pakietowym).`:'Zaznacz szkolenia w kalkulatorze pakietu powyżej.';btn=!packSel.length?'Wyślij zapytanie':'Przejdź do płatności'}
- else if(paid(t)){txt=`Płatność online ${t.price} zł zaraz po wysłaniu formularza. Termin potwierdzimy mailowo.`;btn='Przejdź do płatności'}
+const mode=()=>{const v=sel.value;const t=T.find(x=>x.id===v);const k=Math.max(1,+$('#count').value||1);let txt,btn;
+ const ppl=k>1?`, ${os(k)} (rabat ${disc(k)*100}% od ceny za osobę)`:'';
+ if(v==='pakiet'){const p=grp(pack(packSel.length),k);txt=packSel.length?`Pakiet: ${packSel.map(id=>T.find(x=>x.id===id).name).join(', ')}${ppl}. Razem ${zl(p)}. Teraz płacisz online zadatek ${zl(dep(p))}, resztę w dniu szkolenia.`:'Zaznacz szkolenia w kalkulatorze pakietu powyżej.';btn=!packSel.length?'Wyślij zapytanie':'Zapłać zadatek'}
+ else if(paid(t)){const p=grp(t.price,k);txt=`${t.name}${ppl}: razem ${zl(p)}. Teraz płacisz online zadatek ${zl(dep(p))}, resztę w dniu szkolenia. Termin potwierdzimy mailowo.`;btn='Zapłać zadatek'}
  else{txt='Bez płatności teraz. Oddzwonimy z terminem i ceną.';btn='Wyślij zapytanie'}
  $('#mode').textContent=txt;$('#submit').textContent=btn};
-sel.addEventListener('change',mode);
+sel.addEventListener('change',mode);$('#count').addEventListener('input',mode);
 const who=()=>{const pri=$('#who-pri').checked;$('#niplab').firstChild.textContent=pri?'NIP (niewymagany)':'NIP do faktury'};
 document.querySelectorAll('input[name=who]').forEach(r=>r.addEventListener('change',who));
 document.addEventListener('click',e=>{const a=e.target.closest('[data-pick]');if(a){sel.value=a.dataset.pick;mode()}});
