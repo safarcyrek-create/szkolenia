@@ -146,6 +146,21 @@ footer p{max-width:70ch}
 </style>
 </head>
 <body>
+<style>
+.snav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,light-dark(#f5f6f9,#12151c) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid light-dark(#d9dde6,#2c3240);color:light-dark(#1c2130,#eceef4);font-family:Figtree,system-ui,sans-serif;color-scheme:light dark}
+.snav .w{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:12px max(5vw,16px)}
+.snav .lg{font-size:22px;font-weight:600;text-decoration:none;color:inherit;margin-right:auto}
+.snav .lg small{font-size:14px;font-weight:500;color:light-dark(#5d6577,#a9b0c0);margin-left:6px}
+.snav .ln{display:flex;gap:18px;flex-wrap:wrap}
+.snav .ln a{text-decoration:none;color:inherit;font-weight:500;font-size:15px;padding:10px 0}
+.snav .ln a:hover,.snav .ln a.on{color:light-dark(#b5473b,#ff8f78)}
+body aside{top:84px!important}
+</style>
+<nav class="snav" aria-label="Nawigacja strony"><div class="w">
+  <a class="lg" href="../">Szkolenia<small>kosmetologiczne</small></a>
+  <div class="ln"><a href="../#dla-kogo">Dla kogo</a><a href="../#szkolenia">Szkolenia</a><a href="../#cennik">Cennik</a><a class="on" href="./" aria-current="page">Kurs online</a><a href="../#zapisy">Zapisy</a><a href="../#kontakt">Kontakt</a></div>
+</div></nav>
+
 
 <div class="draft">Wersja robocza do akceptacji. <span class="v">⚠</span> oznacza twierdzenie, które przed udostępnieniem uczestniczkom potwierdza prowadząca lub instrukcja producenta.</div>
 
