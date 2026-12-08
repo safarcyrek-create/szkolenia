@@ -185,7 +185,7 @@ body.on-sub .home{display:none}
 
 <section class="home band" id="szkolenia"><div class="wrap">
   <h2>Szkolenia</h2>
-  <p class="lead">Każde szkolenie łączy teorię z praktyką i kończy się zaświadczeniem o ukończeniu. Kliknij szkolenie, żeby zobaczyć program i harmonogram. Przed szkoleniem możesz przejść <a href="https://claude.ai/artifact/9wi8G74VSL9hAxoijni5bu" target="_blank" rel="noopener">kurs przygotowawczy online</a>.</p>
+  <p class="lead">Każde szkolenie łączy teorię z praktyką i kończy się zaświadczeniem o ukończeniu. Kliknij szkolenie, żeby zobaczyć program i harmonogram. Przed szkoleniem możesz przejść <a href="kurs/" target="_blank" rel="noopener">kurs przygotowawczy online</a>.</p>
   <div class="filters" role="group" aria-label="Filtr szkoleń" id="filters"></div>
   <div class="grid" id="cards"></div>
 </div></section>
@@ -326,7 +326,7 @@ $('#f').addEventListener('submit',e=>{e.preventDefault();const miss=['name','pho
  const b=document.createElement('button');b.className='btn ghost';b.type='button';b.textContent='Wróć do formularza';b.addEventListener('click',()=>{box.replaceWith($('#f'));$('#f').hidden=false});
  box.append(h,p,b);$('#f').hidden=true;$('#formbox').append(box)});
 
-const COURSE='https://claude.ai/artifact/9wi8G74VSL9hAxoijni5bu';
+const COURSE='kurs/';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const sub=t=>`<a class="back" href="#szkolenia">← Wszystkie szkolenia</a>
 <div class="subvis" style="background-image:url(${IMG[(t.cat==='laser'||t.cat==='sprzet')?(t.id.startsWith('dep')?'dep-sub':t.id):t.cat]}),linear-gradient(135deg,#5d6577,#c9ccd6)"></div>
