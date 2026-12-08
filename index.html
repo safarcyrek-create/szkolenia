@@ -329,7 +329,7 @@ $('#f').addEventListener('submit',e=>{e.preventDefault();const miss=['name','pho
 const COURSE='https://claude.ai/artifact/9wi8G74VSL9hAxoijni5bu';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const sub=t=>`<a class="back" href="#szkolenia">← Wszystkie szkolenia</a>
-<div class="subvis" style="background-image:url(img/${IMG[t.cat==='laser'?t.id:t.cat]}.png),linear-gradient(135deg,#5d6577,#c9ccd6)"></div>
+<div class="subvis" style="background-image:url(${IMG[t.cat==='laser'?t.id:t.cat]}),linear-gradient(135deg,#5d6577,#c9ccd6)"></div>
 <div class="subhead"><div><span class="tag">${esc(t.tag)} · ${esc(t.sub)}</span><h1>${esc(t.name)}</h1><p class="lead">${esc(t.opis)}</p>
 <div class="cta" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px"><a class="btn" href="#zapisy" data-pick="${t.id}">${paid(t)?'Zapisz się i zapłać':'Zapytaj o termin'}</a><a class="btn ghost" href="${COURSE}" target="_blank" rel="noopener">Kurs przygotowawczy online</a></div></div>
 <dl class="kv"><div><dt>Cena</dt><dd>${priceHtml(t)}</dd></div><div><dt>Czas</dt><dd>${esc(t.time)}</dd></div><div><dt>Forma</dt><dd>${esc(t.form)}</dd></div><div><dt>Dla kogo</dt><dd>${esc(t.who)}</dd></div><div><dt>Wymagania</dt><dd>${esc(t.req)}</dd></div><div><dt>Praktyka</dt><dd>${esc(t.practice)}</dd></div>${t.variants?`<div><dt>Warianty</dt><dd>${esc(t.variants)}</dd></div>`:''}<div><dt>Miejsce</dt><dd>${t.id==='obs'?'u Was w gabinecie lub w Bielsku-Białej':'ul. Broniewskiego 39, Bielsko-Biała'}</dd></div></dl></div>
