@@ -133,13 +133,17 @@ body.on-sub .home{display:none}
 @media(max-width:900px){.hero-top,.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.aud,.row,footer .cols{grid-template-columns:minmax(0,1fr)}.facts b{font-size:22px}nav .links{gap:12px;font-size:14px}th,td{padding:10px 4px}}
 .lvl{position:absolute;left:14px;top:14px;padding:5px 12px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:rgba(79,88,107,.82);backdrop-filter:blur(4px)}.lvl.m{background:linear-gradient(135deg,#2f3646,#b5473b)}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:24px}
+.cert-grid figure{margin:0}
+.cert-grid img{width:100%;height:auto;border-radius:10px;box-shadow:0 14px 34px rgba(28,33,48,.22);display:block}
+.cert-grid figcaption{font-size:14px;color:var(--mute);margin-top:8px}
 </style>
 </head>
 <body>
 <div class="draft">Wersja robocza do akceptacji. Nazwa marki, ceny, terminy i dane kontaktowe oznaczone „do ustalenia” czekają na uzupełnienie.</div>
 <nav><div class="wrap">
   <a class="logo" href="#start">Szkolenia<small>kosmetologiczne</small></a>
-  <div class="links"><a href="#dla-kogo">Dla kogo</a><a href="#szkolenia">Szkolenia</a><a href="#cennik">Cennik</a><a href="kurs/">Kurs online</a><a href="#zapisy">Zapisy</a><a href="#kontakt">Kontakt</a></div>
+  <div class="links"><a href="#dla-kogo">Dla kogo</a><a href="#szkolenia">Szkolenia</a><a href="#cennik">Cennik</a><a href="kurs/">Kurs online</a><a href="#zapisy">Zapisy</a><a href="#certyfikaty">Certyfikaty</a><a href="#kontakt">Kontakt</a></div>
 </div></nav>
 
 <header class="home band hero" id="start"><div class="wrap">
@@ -265,6 +269,20 @@ body.on-sub .home{display:none}
     </form>
   </div>
 </div></section>
+
+<section class="home band" id="certyfikaty">
+  <div class="wrap">
+    <h2>Certyfikaty</h2>
+    <p>Po zaliczeniu szkolenia dostajesz mailem certyfikat ukończenia w PDF. Jest na nim Twoje imię i nazwisko, nazwa i kod szkolenia, liczba godzin, termin, nazwisko prowadzącej i numer certyfikatu.</p>
+    <p>Kod QR w rogu prowadzi do naszej strony. Tam pracodawca albo klientka sprawdzi w kilka sekund, że certyfikat jest prawdziwy. Wystarczy zeskanować kod albo wpisać numer.</p>
+    <p>Certyfikaty wydajemy tylko online. Wersji drukowanych nie ma, a PDF możesz wydrukować sama, jeśli chcesz go powiesić w gabinecie.</p>
+    <div class="cert-grid">
+      <figure><img src="certyfikaty/certyfikat-dep-p.webp" alt="Wzór certyfikatu ukończenia szkolenia Depilacja laserowa – Basic" loading="lazy" width="1400" height="990"><figcaption>Depilacja laserowa – Basic (DEP-P)</figcaption></figure>
+      <figure><img src="certyfikaty/certyfikat-ipl.webp" alt="Wzór certyfikatu ukończenia szkolenia IPL" loading="lazy" width="1400" height="990"><figcaption>IPL</figcaption></figure>
+      <figure><img src="certyfikaty/certyfikat-spr-onda.webp" alt="Wzór certyfikatu ukończenia szkolenia z urządzenia Onda" loading="lazy" width="1400" height="990"><figcaption>Szkolenie z urządzenia Onda (SPR-ONDA)</figcaption></figure>
+    </div>
+  </div>
+</section>
 
 <section class="home band soft" id="regulamin"><div class="wrap" style="max-width:860px">
   <h2>Regulamin szkoleń</h2>
