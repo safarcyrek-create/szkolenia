@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Szkolenia kosmetologiczne</title>
+<meta name="claude:search" content="Strona internetowa ze szkoleniami kosmetologicznymi dla gabinetów i kosmetyczek: depilacja laserowa, IPL, laser frakcyjny, praca z ciałem, szkolenia z urządzeń i z obsługi klienta. Zawiera opis szkoleń, cennik z pakietami, kalkulator pakietu oraz formularz zapisu z płatnością online lub zapytaniem o wycenę. Jasna, elegancka strona z ilustracją przekroju skóry i wiązki lasera.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, calm and professional: a clinic teaching other clinics
+   IDEA a clinic's training prospectus: treatment cards, a price list, a sign-up slip
+   PICTURE a skin cross-section with a laser beam reaching a hair follicle
+   COLOUR white ground, deep berry bands, blush skin tones, coral light accent
+   TYPE Fraunces display + Figtree text
+   LAYOUT title across the top, scene full width beneath; cards in a grid; form in one column beside the price list */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#160c11);--ink:light-dark(#24141b,#f6eaee);--mute:light-dark(#6d5961,#c4aeb7);--berry:light-dark(#5a1834,#3a0f22);--berry-ink:#fbeef2;--blush:light-dark(#fbebe5,#26151c);--line:light-dark(#ecd9d6,#3a2630);--coral:light-dark(#e8492c,#ff7a5f);--card:light-dark(#ffffff,#1e1117)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5.2vw,56px)}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:12px}
+h3{font-size:22px}
+p{margin:0 0 12px}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.lead{font-size:18px;color:var(--mute);max-width:62ch}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:12px max(5vw,16px)}
+.logo{font-family:Fraunces,Georgia,serif;font-size:22px;font-weight:600;text-decoration:none;margin-right:auto}
+.logo small{font-family:Figtree,sans-serif;font-size:14px;font-weight:500;color:var(--mute);margin-left:6px}
+nav .links{display:flex;gap:18px;flex-wrap:wrap}
+nav .links a{text-decoration:none;font-weight:500;font-size:15px;padding:10px 0}
+nav .links a:hover{color:var(--coral)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border-radius:999px;border:0;background:var(--coral);color:#fff;font:600 16px Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.06)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.hero{padding-bottom:0}
+.hero-top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.hero-top .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;border-top:1px solid var(--line);padding-top:16px}
+.facts b{display:block;font-family:Fraunces,Georgia,serif;font-size:28px;font-weight:600}
+.facts span{font-size:14px;color:var(--mute)}
+.scene{position:relative;height:clamp(240px,34vw,400px);margin-top:28px}
+.scene svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.pulse{animation:pulse 2.4s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.pulse{animation:none}html{scroll-behavior:auto}}
+.dark{background:var(--berry);color:var(--berry-ink)}
+.dark .lead{color:color-mix(in srgb,var(--berry-ink) 78%,transparent)}
+.aud{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:24px}
+.aud article{border:1px solid color-mix(in srgb,var(--berry-ink) 25%,transparent);border-radius:18px;padding:24px}
+.aud ul{margin:12px 0 0;padding-left:20px}
+.aud li{margin-bottom:6px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 24px}
+.filters button{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:500 15px Figtree,sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card .tag{font-size:13px;font-weight:600;color:var(--coral)}
+.card .meta{display:flex;gap:8px 16px;flex-wrap:wrap;font-size:14px;color:var(--mute)}
+.card .meta span{white-space:nowrap}
+.card details{border-top:1px solid var(--line);padding-top:10px}
+.card summary{cursor:pointer;font-weight:600;min-height:32px}
+.card details ul{margin:8px 0 0;padding-left:20px;font-size:15px}
+.card .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:12px}
+.price{font-family:Fraunces,Georgia,serif;font-size:24px;font-weight:600;white-space:nowrap}
+.price.tbd{font-family:Figtree,sans-serif;font-size:15px;font-weight:500;color:var(--mute)}
+.soft{background:var(--blush)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line)}
+th{font-size:14px;color:var(--mute);font-weight:600}
+td.num,th.num{text-align:right;white-space:nowrap}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.checks{display:grid;gap:4px;margin:12px 0}
+.checks label{display:flex;align-items:center;gap:12px;min-height:44px;cursor:pointer}
+.checks input{width:20px;height:20px;accent-color:var(--coral)}
+.total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:14px;flex-wrap:wrap}
+.total b{font-family:Fraunces,Georgia,serif;font-size:36px;white-space:nowrap}
+.note{font-size:14px;color:var(--mute)}
+blockquote{margin:16px 0 0;font-family:Fraunces,Georgia,serif;font-size:clamp(22px,2.6vw,30px);line-height:1.25}
+form{display:grid;gap:14px}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label.f{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Figtree,sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;min-height:46px;width:100%}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg label{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px;border:1.5px solid var(--line);border-radius:999px;cursor:pointer;font-weight:500}
+.seg input{width:18px;height:18px;min-height:0;accent-color:var(--coral)}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;font-weight:400}
+.consent input{width:20px;height:20px;min-height:0;margin-top:2px;flex:none;accent-color:var(--coral)}
+.mode{border-radius:14px;padding:14px 16px;background:var(--blush);font-size:15px}
+.done{border:2px solid var(--coral);border-radius:18px;padding:22px}
+footer{background:var(--berry);color:var(--berry-ink)}
+footer .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+footer .note{color:color-mix(in srgb,var(--berry-ink) 70%,transparent)}
+.reg summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.regl{padding-left:22px;font-size:15px}
+.regl li{margin-bottom:10px}
+.cl{text-decoration:none}.cl:hover{color:var(--coral)}
+.more{font-weight:600;font-size:15px;color:var(--coral);text-decoration:underline;text-underline-offset:3px;min-height:32px;display:inline-flex;align-items:center}
+body.on-sub .home{display:none}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none;color:var(--mute)}
+.back:hover{color:var(--coral)}
+.subhead{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 48px;align-items:start;margin:8px 0 32px}
+.subhead .tag{font-size:14px;font-weight:600;color:var(--coral)}
+.subhead h1{margin:6px 0 12px}
+.kv{background:var(--blush);border-radius:18px;padding:20px;display:grid;gap:12px}
+.kv div{display:grid;gap:2px}.kv dt{font-size:13px;color:var(--mute);font-weight:600}.kv dd{margin:0;font-size:15px}
+.kv .price{font-size:28px}
+.subgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px;align-items:start}
+.ef{padding-left:20px;margin:8px 0 0}.ef li{margin-bottom:8px}
+.day{margin-bottom:24px}.day h3{font-size:19px;margin-bottom:6px}
+.day td:first-child{white-space:nowrap;font-variant-numeric:tabular-nums;width:1%;color:var(--mute)}
+.day td:nth-child(2){font-weight:600;width:28%}
+.cert{border-left:3px solid var(--coral);padding:4px 0 4px 14px;font-size:15px;color:var(--mute);margin-top:20px}
+@media(max-width:900px){.subhead,.subgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0;width:auto!important}.stack td::before{content:attr(data-l)": ";color:var(--mute);font-weight:400}}
+.draft{font-size:13px;text-align:center;padding:10px 16px;background:var(--blush);color:var(--mute)}
+@media(max-width:900px){.hero-top,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.aud,.row,footer .cols{grid-template-columns:minmax(0,1fr)}.facts b{font-size:22px}nav .links{gap:12px;font-size:14px}th,td{padding:10px 4px}}
+</style>
+</head>
+<body>
+<div class="draft">Wersja robocza do akceptacji. Nazwa marki, ceny, terminy i dane kontaktowe oznaczone „do ustalenia” czekają na uzupełnienie.</div>
+<nav><div class="wrap">
+  <a class="logo" href="#start">Szkolenia<small>kosmetologiczne</small></a>
+  <div class="links"><a href="#dla-kogo">Dla kogo</a><a href="#szkolenia">Szkolenia</a><a href="#cennik">Cennik</a><a href="#zapisy">Zapisy</a><a href="#kontakt">Kontakt</a></div>
+</div></nav>
+
+<header class="home band hero" id="start"><div class="wrap">
+  <div class="hero-top">
+    <div>
+      <h1>Szkolenia z zabiegów, które wykonujemy na co dzień w naszym gabinecie</h1>
+      <div class="cta"><a class="btn" href="#szkolenia">Zobacz szkolenia</a><a class="btn ghost" href="#zapisy">Zapisz się lub zapytaj</a></div>
+    </div>
+    <div>
+      <p class="lead">Uczymy gabinety kosmetologiczne i kosmetyczki pracy z laserem, IPL i urządzeniami do ciała, a zespoły gabinetów obsługi klienta. Teoria, test i praktyka na sprzęcie. Szkolenia stacjonarne prowadzimy w Bielsku-Białej, przy ul. Broniewskiego 39.</p>
+      <div class="facts">
+        <div><b>11</b><span>szkoleń</span></div>
+        <div><b>1–2 dni</b><span>lub 3 h ze sprzętu</span></div>
+        <div><b>1800 zł</b><span>szkolenie ze sprzętu</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" id="skin"></svg>
+  </div>
+</div></header>
+
+<section class="home band dark" id="dla-kogo"><div class="wrap">
+  <h2>Dla kogo są szkolenia</h2>
+  <p class="lead">Dwie grupy, dwa sposoby zapisu: szkolenia ze stałą ceną opłacasz online przy zapisie, a szkolenia dopasowane do gabinetu wyceniamy po rozmowie.</p>
+  <div class="aud">
+    <article>
+      <h3>Gabinety kosmetologiczne</h3>
+      <ul>
+        <li>szkolenie zespołu z obsługi klienta, z dojazdem do gabinetu</li>
+        <li>opcjonalnie wizyta tajemniczego klienta przed szkoleniem</li>
+        <li>program dopasowany do sprzętu, który już macie</li>
+        <li>faktura na firmę</li>
+      </ul>
+    </article>
+    <article>
+      <h3>Kosmetyczki i kosmetolożki</h3>
+      <ul>
+        <li>szkolenia podstawowe dla zaczynających z laserem i IPL</li>
+        <li>doszkolenie dla osób, które już wykonują zabiegi</li>
+        <li>szkolenia ze sprzętu w 3 godziny, w pakietach taniej</li>
+        <li>faktura na firmę lub imienna</li>
+      </ul>
+    </article>
+  </div>
+</div></section>
+
+<section class="home band" id="szkolenia"><div class="wrap">
+  <h2>Szkolenia</h2>
+  <p class="lead">Każde szkolenie łączy teorię z praktyką i kończy się zaświadczeniem o ukończeniu. Kliknij szkolenie, żeby zobaczyć program i harmonogram. Przed szkoleniem możesz przejść <a href="https://claude.ai/artifact/9wi8G74VSL9hAxoijni5bu" target="_blank" rel="noopener">kurs przygotowawczy online</a>.</p>
+  <div class="filters" role="group" aria-label="Filtr szkoleń" id="filters"></div>
+  <div class="grid" id="cards"></div>
+</div></section>
+
+<section class="home band soft" id="cennik"><div class="wrap two">
+  <div>
+    <h2>Szkolenia ze sprzętu i pakiety</h2>
+    <p class="lead">Teoria i praktyka na urządzeniu, 3 godziny.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Urządzenie</th><th>Czas</th><th class="num">Cena</th></tr></thead>
+      <tbody id="ptable"></tbody>
+    </table></div>
+    <p class="note" style="margin-top:12px">Ceny są cenami końcowymi, sprzedawca jest zwolniony z VAT. Ceny pakietów i promocji: do ustalenia.</p>
+  </div>
+  <div class="calc">
+    <h3>Złóż swój pakiet</h3>
+    <div class="checks" id="calc"></div>
+    <div class="total"><span id="tlabel">Wybierz szkolenia</span><b id="tsum">0 zł</b></div>
+    <p class="note" id="tsave" style="margin-top:8px"></p>
+    <button class="btn" type="button" id="calcgo" style="width:100%;margin-top:8px">Zapisz się na wybrane</button>
+  </div>
+</div></section>
+
+<section class="home band dark"><div class="wrap two">
+  <div>
+    <h2>Obsługa klienta w gabinecie</h2>
+    <p class="lead">Szkolenie dla pracowników, prowadzone u Was. Zaczynamy od tego, co jest dostępne w gabinecie i co można z tego wyciągnąć, biorąc pod uwagę Wasze problemy i cel.</p>
+    <a class="btn" href="#zapisy" data-pick="obs">Zapytaj o wycenę</a>
+  </div>
+  <blockquote>„Usługa w każdym gabinecie może być taka sama, ale obsługa już nie!”</blockquote>
+</div></section>
+
+<section class="band sub" id="view" hidden><div class="wrap" id="vw"></div></section>
+
+<section class="band" id="zapisy"><div class="wrap two">
+  <div>
+    <h2>Zapisy</h2>
+    <p class="lead">Wybierz szkolenie. Przy szkoleniach ze stałą ceną po wysłaniu formularza przejdziesz do płatności online (karta, BLIK, przelew). Przy pozostałych oddzwonimy z terminem i wyceną.</p>
+    <p class="note">Formularz pyta o NIP, żeby od razu wystawić fakturę na firmę. Fakturę wystawia Monta Andrzej Cyrek (bez VAT). Rezygnacja i zmiana terminu według <a href="#regulamin">regulaminu szkoleń</a>.</p>
+  </div>
+  <div id="formbox">
+    <form id="f" novalidate>
+      <label class="f">Szkolenie
+        <select id="training" required></select>
+      </label>
+      <div class="mode" id="mode"></div>
+      <div class="seg" role="radiogroup" aria-label="Kto się zapisuje">
+        <label><input type="radio" name="who" id="who-gab" value="Gabinet" checked> Gabinet</label>
+        <label><input type="radio" name="who" id="who-kos" value="Kosmetyczka"> Kosmetyczka</label>
+        <label><input type="radio" name="who" id="who-pri" value="Osoba prywatna"> Osoba prywatna</label>
+      </div>
+      <div class="row">
+        <label class="f">Imię i nazwisko<input id="name" autocomplete="name" required></label>
+        <label class="f">Telefon<input id="phone" type="tel" autocomplete="tel" required></label>
+      </div>
+      <div class="row">
+        <label class="f">E-mail<input id="email" type="email" autocomplete="email" required></label>
+        <label class="f" id="niplab">NIP do faktury<input id="nip" inputmode="numeric"></label>
+      </div>
+      <label class="f">Liczba osób<input id="count" type="number" min="1" value="1"></label>
+      <label class="f">Wiadomość (opcjonalnie)<textarea id="msg" rows="3" placeholder="np. preferowany termin, sprzęt w gabinecie"></textarea></label>
+      <label class="consent"><input type="checkbox" id="rodo" required> Zgadzam się na przetwarzanie danych w celu obsługi zgłoszenia i akceptuję <a href="#regulamin">regulamin szkoleń</a>.</label>
+      <p class="note" id="err" role="alert" style="color:var(--coral);margin:0"></p>
+      <button class="btn" type="submit" id="submit">Wyślij</button>
+    </form>
+  </div>
+</div></section>
+
+<section class="home band soft" id="regulamin"><div class="wrap" style="max-width:860px">
+  <h2>Regulamin szkoleń</h2>
+  <p class="note">Projekt do weryfikacji przez prawnika. Wartości oznaczone „do ustalenia” czekają na decyzję.</p>
+  <details class="reg"><summary>Pokaż pełną treść regulaminu</summary>
+  <ol class="regl">
+   <li><b>Organizator.</b> Organizatorem szkoleń i sprzedawcą jest Monta - Andrzej Cyrek, ul. Henryka Sienkiewicza 20, 32-400 Myślenice, NIP 6811788025, REGON 120727249. Szkolenia stacjonarne odbywają się przy ul. Broniewskiego 39 w Bielsku-Białej. Szkolenie z obsługi klienta odbywa się w gabinecie zamawiającego.</li>
+   <li><b>Zapisy.</b> Zapis następuje przez formularz na stronie, telefonicznie lub e-mailem. Przy szkoleniach z płatnością online umowa zostaje zawarta z chwilą zaksięgowania płatności i wysłania potwierdzenia e-mailem. Przy szkoleniach wycenianych indywidualnie umowa zostaje zawarta po akceptacji wyceny i terminu przez obie strony.</li>
+   <li><b>Ceny i płatności.</b> Ceny podane na stronie są cenami końcowymi. Sprzedawca jest zwolniony z VAT, więc do ceny nie dolicza się podatku VAT. Płatność online obsługuje operator płatności (do ustalenia). Szkolenia wyceniane indywidualnie opłaca się przelewem na podstawie faktury proforma, w terminie do ustalenia.</li>
+   <li><b>Faktury.</b> Faktura jest wystawiana na dane podane w formularzu. Faktury dla firm są wystawiane zgodnie z obowiązującymi przepisami, w tym przez Krajowy System e-Faktur, gdy obowiązek ten obejmuje sprzedawcę.</li>
+   <li><b>Rezygnacja i zmiana terminu.</b> Rezygnacja zgłoszona e-mailem najpóźniej do ustalenia dni przed szkoleniem daje prawo do zwrotu całej wpłaty. Przy późniejszej rezygnacji uczestnik może bezpłatnie przenieść udział na inny termin lub wskazać inną osobę na swoje miejsce. Nieobecność na szkoleniu bez wcześniejszej rezygnacji nie uprawnia do zwrotu.</li>
+   <li><b>Prawa konsumenta.</b> Osoba prywatna, która zawarła umowę przez internet, może od niej odstąpić w ciągu 14 dni bez podania przyczyny. Jeśli zażąda rozpoczęcia szkolenia przed upływem tego terminu, a szkolenie zostanie w pełni przeprowadzone, prawo odstąpienia wygasa, o czym zostanie poinformowana przed zapisem. Zapis ten nie dotyczy osób kupujących w ramach działalności gospodarczej o charakterze zawodowym.</li>
+   <li><b>Odwołanie szkolenia przez organizatora.</b> Organizator może odwołać szkolenie z ważnych przyczyn, w tym przy zbyt małej liczbie uczestników (minimum do ustalenia). Uczestnik wybiera wtedy nowy termin albo otrzymuje zwrot całej wpłaty w ciągu 14 dni.</li>
+   <li><b>Przebieg szkolenia.</b> Uczestnik przestrzega zasad bezpieczeństwa i poleceń prowadzącego podczas części praktycznej. Materiały szkoleniowe służą wyłącznie do użytku własnego uczestnika.</li>
+   <li><b>Reklamacje.</b> Reklamacje można składać e-mailem (adres do ustalenia). Organizator odpowiada w ciągu 14 dni.</li>
+   <li><b>Dane osobowe.</b> Administratorem danych osobowych jest Monta - Andrzej Cyrek. Dane są przetwarzane w celu obsługi zapisu, przeprowadzenia szkolenia i wystawienia faktury. Szczegóły opisuje polityka prywatności.</li>
+  </ol>
+  </details>
+</div></section>
+
+<footer class="band" id="kontakt"><div class="wrap">
+  <div class="cols">
+    <div><h3>Szkolenia kosmetologiczne</h3><p class="note" style="margin-top:8px">Szkolenia dla gabinetów i kosmetyczek. Nazwa marki: do ustalenia.</p><p class="note">Organizator i sprzedawca:<br>Monta - Andrzej Cyrek<br>ul. Henryka Sienkiewicza 20, 32-400 Myślenice<br>NIP 6811788025 · REGON 120727249<br>Sprzedawca zwolniony z VAT</p></div>
+    <div><p><b>Kontakt</b></p><p class="note">Telefon: do ustalenia<br>E-mail: do ustalenia</p></div>
+    <div><p><b>Adres</b></p><p class="note">ul. Broniewskiego 39<br>Bielsko-Biała<br><a href="#regulamin">Regulamin szkoleń</a><br>Polityka prywatności: do przygotowania</p></div>
+  </div>
+</div></footer>
+
+<script>
+{
+const D={"dep-p": {"cat": "laser", "tag": "Laser", "name": "Depilacja laserowa – Basic", "sub": "Kurs podstawowy, 2 dni", "time": "2 dni, 13 h", "form": "teoria, test, praktyka na LightSheer", "price": null, "intro": "Dla osób, które zaczynają pracę z laserem. Teoria, test i praktyka na laserze LightSheer, na dużej i małej głowicy.", "who": "kosmetolożki, kosmetyczki i właściciele gabinetów, którzy zaczynają pracę z laserem lub planują zakup", "req": "wykształcenie kosmetyczne lub praktyka w gabinecie; podstawy anatomii skóry", "practice": "LightSheer, duża i mała głowica", "opis": "Depilacja laserowa od podstaw – 2 dni. Pierwszy dzień to solidna teoria: jak działa światło, czym różnią się lasery 755, 808 i 1064 nm od IPL, jak rozpoznać fototyp i kiedy odmówić zabiegu. Dowiesz się też, dlaczego depilacja boli i dlaczego czasem nie działa, i jak to wytłumaczyć klientce. Drugi dzień to test i praktyka na modelkach pod okiem prowadzącej, na laserze LightSheer: technika, ułożenie klientki i ergonomia. Szkolenie jest ogólne, więc zasady przeniesiesz na każdy laser, na którym będziesz pracować. Wyjedziesz z wzorami dokumentów i zaświadczeniem o ukończeniu szkolenia.", "ef": ["wyjaśnia zasadę selektywnej fototermolizy i rolę chromoforów (melanina, hemoglobina, woda)", "opisuje budowę mieszka włosowego i fazy wzrostu (anagen, katagen, telogen) oraz ich wpływ na liczbę zabiegów", "wymienia przeciwwskazania bezwzględne i względne, w tym leki światłouczulające", "wyjaśnia przyczyny bólu i braku efektów (jasny/siwy włos, hormony, za niskie parametry, złe odstępy)", "przeprowadza wywiad, określa fototyp wg Fitzpatricka i kwalifikuje lub odsyła klientkę", "wyjaśnia zasady doboru parametrów (fluencja, czas impulsu, plamka, chłodzenie) do fototypu i włosa, ustawia je na LightSheer i wykonuje test próbny", "wykonuje zabieg na modelce z zachowaniem BHP i rozpoznaje prawidłową reakcję skóry", "przekazuje zalecenia przed- i pozabiegowe, udziela pierwszej pomocy przy niepożądanej reakcji („pierwsze SOS”) i prowadzi dokumentację", "układa klientkę i organizuje stanowisko do depilacji pach, łydek i bikini z zachowaniem ergonomii pracy", "przerywa lub odmawia zabiegu, gdy bezpieczeństwo klientki tego wymaga, i komunikuje realne oczekiwania"], "days": [{"t": "Dzień 1 (teoria, 7 h)", "rows": [["9:00–10:30", "T1 Fizyka światła", "widmo elektromagnetyczne, zakresy światła, laser a IPL, fluencja, czas impulsu, plamka, czas relaksacji termicznej"], ["10:45–12:15", "T2 Rodzaje urządzeń", "lasery 755 / 808 / 1064 nm, IPL; porównanie sprzętów i metod pracy (stacjonarnie, „in motion”); na co patrzeć przy zakupie"], ["13:00–14:00", "T3 Skóra → włos", "budowa skóry i mieszka, fazy wzrostu, hormony, kolor i grubość włosa, fototypy Fitzpatricka"], ["14:15–15:45", "T4 Kwalifikacja", "przeciwwskazania, leki światłouczulające (ulotka często milczy, więc lista + źródła), opalenizna, ciąża, tatuaże, znamiona; wywiad i zgoda"], ["16:00–17:00", "T5 Problemy i komunikacja", "dlaczego boli, dlaczego nie działa; opieka pozabiegowa; „pierwsze SOS”: rozpoznanie reakcji niepożądanej, schłodzenie, przerwanie serii, kiedy do lekarza; quiz kontrolny"]]}, {"t": "Dzień 2 (test i praktyka, 7 h)", "rows": [["9:00–10:00", "Test i omówienie", "test 20 pytań z dnia 1, omówienie błędów i powtórka braków"], ["10:00–10:45", "P1 BHP i stanowisko", "okulary, strefa, uruchomienie i wyłączenie, higiena głowicy"], ["10:45–12:30", "P2 Pokaz + praca pod nadzorem", "pokaz na LightSheer (duża i mała głowica), kwalifikacja, test próbny; ułożenie klientki i ergonomia przy pachach, łydkach i bikini"], ["13:15–15:30", "P3 Praca samodzielna", "każda uczestniczka wykonuje min. 2 obszary pod okiem prowadzącej"], ["15:30–16:00", "Zaliczenie i zaświadczenia", "lista kontrolna, informacja zwrotna, ewaluacja szkolenia"]]}]}, "dep-m": {"cat": "laser", "tag": "Laser", "name": "Depilacja laserowa – Master", "sub": "Poziom zaawansowany, 2 dni", "time": "2 dni, 14 h", "form": "teoria, test, praktyka na LightSheer", "price": null, "intro": "Dla osób, które już wykonują depilację. Trudne przypadki, analiza powikłań i korekta techniki na LightSheer.", "who": "osoby wykonujące depilację laserową lub IPL, które chcą się doszkolić", "req": "zaświadczenie z kursu podstawowego (dowolnego organizatora) lub praktyka w zawodzie; ankieta przed szkoleniem: sprzęt, typowe problemy, 1–2 własne przypadki ze zdjęciami", "practice": "LightSheer, duża i mała głowica", "opis": "Depilacja laserowa Master – 2 dni. Dla osób, które już pracują laserem. Pierwszy dzień to trudne przypadki: ciemna skóra, jasny włos, „nie działa” i analiza powikłań, czyli skąd biorą się oparzenia i przebarwienia i co zrobić, gdy się pojawią. Drugi dzień zaczynamy od testu i omówienia braków, bo chcemy wiedzieć, że się nauczyłaś. Potem praktyka na laserze LightSheer. Przynieś swoje przypadki.", "ef": ["wyjaśnia, jak fluencja, czas impulsu, plamka i chłodzenie wpływają na skuteczność i ryzyko, także w fototypach IV–VI", "wyjaśnia mechanizm powikłań: oparzenie, pęcherze, przebarwienie i odbarwienie pozapalne, paradoksalny porost", "analizuje przypadek powikłania i wskazuje przyczynę (kąt głowicy, ciemna kredka do znakowania, lek światłouczulający, zabieg za szybko po wakacjach, parametry)", "analizuje przypadek „nie działa” i proponuje zmianę protokołu", "ocenia reakcję skóry po zabiegu, udziela pierwszej pomocy i decyduje o skierowaniu do lekarza", "koryguje technikę i parametry na trudnych obszarach i fototypach", "prowadzi rozmowę z klientką po powikłaniu i dokumentuje zdarzenie"], "days": [{"t": "Dzień 1 (teoria, 7 h)", "rows": [["9:00–10:30", "M1 Parametry bez tabelki", "fluencja, impuls, plamka, chłodzenie, czas relaksacji; dlaczego te same liczby działają inaczej na różnych urządzeniach"], ["10:45–12:15", "M2 Trudna skóra i trudny włos", "fototypy IV–VI, opalenizna i „za szybko po wakacjach”, włos jasny i siwy, hormony, paradoksalny porost; trudne obszary"], ["13:00–14:45", "M3 Analiza powikłań", "przypadki: głowica nieprostopadle, ciemna kredka zamiast białej, leki światłouczulające, przebarwienia po wakacjach, pęcherze; przyczyna → zapobieganie"], ["15:00–16:15", "M4 Postępowanie po powikłaniu", "pierwsza pomoc, pielęgnacja, kiedy do lekarza, rozmowa z klientką, dokumentacja i zdjęcia, odpowiedzialność"], ["16:15–17:00", "M5 „Nie działa”", "przypadki uczestniczek z ankiety, plan zmian; zapowiedź testu"]]}, {"t": "Dzień 2 (test, omówienie, praktyka, 7 h)", "rows": [["9:00–9:45", "Test sprawdzający", "25 pytań z dnia 1, w tym 3 opisy przypadków; pytania krytyczne o przeciwwskazania i powikłania"], ["9:45–11:00", "Omówienie i powtórka", "wyniki testu, powtórka tematów z największą liczbą błędów, przemyślenia uczestniczek „po przespaniu się”"], ["11:15–13:00", "Praktyka 1", "LightSheer: korekta techniki, kąt głowicy, znakowanie, ułożenie klientki i ergonomia"], ["13:45–16:30", "Praktyka 2", "trudne obszary i fototypy na modelkach, ocena reakcji skóry, dokumentacja zdjęciowa"], ["16:30–17:00", "Zaliczenie", "lista kontrolna, informacja zwrotna, zaświadczenia"]]}]}, "ipl": {"cat": "laser", "tag": "Światło", "name": "IPL", "sub": "Przebarwienia, naczynia, odmładzanie", "time": "2 dni, 13 h lub 1 dzień, 7 h", "form": "teoria, test, praktyka", "price": null, "intro": "Trzy wskazania, trzy segmenty: przebarwienia, naczynka i odmładzanie. Wersja 2-dniowa lub skrócona 1-dniowa.", "who": "kosmetolożki i kosmetyczki pracujące lub planujące pracę na IPL; absolwentki kursu Depilacja laserowa – Basic (wspólna fizyka)", "req": "wykształcenie kosmetyczne lub praktyka w gabinecie; ukończony DEP-P skraca blok fizyki o 1 h", "practice": "zabiegi na modelkach w 3 wskazaniach", "opis": "IPL od teorii do zabiegu – 2 dni (lub 1 dzień w wersji skróconej). Trzy wskazania, trzy segmenty: przebarwienia, naczynka i odmładzanie. Nauczysz się dobierać filtr do problemu i fototypu, rozpoznawać, co możesz zrobić sama, a co wymaga lekarza, i jak prowadzić klientkę po zabiegu. Drugi dzień to test i praktyka na modelkach.", "ef": ["wyjaśnia różnicę między światłem szerokopasmowym a laserem oraz rolę filtrów odcinających", "wymienia wskazania i przeciwwskazania, w tym opaleniznę, leki światłouczulające, zmiany wymagające oceny lekarza (znamiona)", "dobiera filtr, fluencję i impuls do fototypu i wskazania, wykonuje test próbny", "wykonuje zabieg z BHP, rozpoznaje oczekiwaną reakcję (ciemnienie przebarwienia, blanszowanie naczynia)", "przekazuje zalecenia pozabiegowe (fotoprotekcja, pielęgnacja) i planuje serię", "odsyła do dermatologa zmiany niejasne i nie obiecuje efektów niezgodnych z wiedzą"], "days": [{"t": "Wariant A", "rows": [["D1 9:00–10:30", "Podstawy", "chromofory, zakresy światła i filtry, fototypy, wskazania i przeciwwskazania"], ["D1 10:45–12:15", "Segment I – przebarwienia", "rodzaje przebarwień, co IPL leczy, a czego nie, parametry, reakcja skóry"], ["D1 13:00–14:30", "Segment II – naczynia", "rumień, teleangiektazje, trądzik różowaty (współpraca z lekarzem), parametry"], ["D1 14:45–16:15", "Segment III – odmładzanie", "fotostarzenie, seria zabiegów, łączenie z pielęgnacją"], ["D1 16:15–16:45", "Opieka i quiz", "opieka pozabiegowa, przygotowanie do zabiegu, quiz"], ["D2 9:00–10:00", "Segment IV – test", "test 20 pytań + omówienie"], ["D2 10:00–15:30", "Praktyka", "BHP, pokaz, zabiegi na modelkach w 3 wskazaniach"], ["D2 15:30–16:00", "Zaliczenie", "lista kontrolna, zaświadczenia"]]}]}, "rfx": {"cat": "laser", "tag": "Laser", "name": "RésurFX", "sub": "Laser frakcyjny nieablacyjny, 1 dzień", "time": "1 dzień, 7 h", "form": "teoria, test, praktyka", "price": null, "intro": "Laser frakcyjny nieablacyjny 1565 nm na blizny, teksturę skóry i efekt liftingu.", "who": "gabinety z platformą Lumenis M22 / Stellar M22 z głowicą RésurFX lub planujące zakup", "req": "ukończone szkolenie IPL lub Depilacja laserowa – Basic albo praca z urządzeniem laserowym; fototypy i BHP laserowe", "practice": "zabiegi na modelkach: blizny i odmładzanie", "opis": "RésurFX w praktyce – 1 dzień. Laser frakcyjny nieablacyjny 1565 nm na blizny, teksturę skóry i efekt liftingu. Poznasz zasadę działania, nauczysz się oceniać blizny, dobierać parametry i prowadzić serię zabiegów. Po południu praca na modelkach. Kończysz zaświadczeniem o ukończeniu szkolenia.", "ef": ["wyjaśnia zasadę fototermolizy frakcyjnej i różnicę między laserem ablacyjnym a nieablacyjnym", "ocenia bliznę (typ, wiek, kolor) i kwalifikuje lub odsyła do lekarza", "dobiera energię, gęstość i kształt wzoru do wskazania i fototypu", "ustala z klientką realne oczekiwania wobec blizn i liftingu bez obietnic „usunięcia”"], "days": [{"t": "Harmonogram", "rows": [["9:00–10:00", "Fizyka i technologia", "1565 nm, frakcje, skaner, chłodzenie; porównanie z IPL i laserami ablacyjnymi"], ["10:00–11:00", "Problem 1: blizny", "typy blizn, kwalifikacja, parametry, seria, łączenie z innymi metodami"], ["11:15–12:15", "Problem 2: lifting i tekstura", "wiotkość, pory, fotostarzenie, rozstępy; przeciwwskazania; opieka pozabiegowa"], ["12:15–12:45", "Test", "15 pytań + omówienie"], ["13:30–16:30", "Praktyka", "pokaz, zabiegi na modelkach (blizny / odmładzanie), dokumentacja"], ["16:30–17:00", "Zaliczenie", "lista kontrolna, zaświadczenia"]]}]}, "body": {"cat": "cialo", "tag": "Ciało", "name": "Technologie w pracy z ciałem", "sub": "Cellulit, tkanka tłuszczowa, wiotkość, 1 dzień", "time": "1 dzień, 7 h", "form": "teoria, praktyka na 3 urządzeniach", "price": null, "intro": "Od problemu klientki do technologii: ultradźwięki, kawitacja, RF, elektrostymulacja, infuzja tlenowa i światło, oraz jak je łączyć.", "who": "kosmetyczki i kosmetolożki, które mają lub kupują urządzenia do ciała", "req": "podstawy anatomii i fizjologii skóry oraz układu chłonnego", "practice": "stacje, zabiegi na 3 urządzeniach", "opis": "Ciało w gabinecie: cellulit, tkanka tłuszczowa, wiotkość – 1 dzień. Zaczynamy od problemu klientki, nie od urządzenia. Dowiesz się, jak działają ultradźwięki, kawitacja, RF, elektrostymulacja, infuzja tlenowa i światło, kiedy ich nie stosować i jak łączyć je w skuteczną serię. Po południu pracujesz na trzech urządzeniach. Wyjedziesz z gotowymi protokołami i zaświadczeniem.", "ef": ["wyjaśnia mechanizm działania każdej technologii z listy (ultradźwięki, kawitacja, RF, prądy, światło, tlen)", "wymienia przeciwwskazania wspólne i swoiste (rozrusznik i implanty metalowe przy prądach i RF, ciąża, nowotwory, zakrzepica)", "ocenia problem klientki (pomiary, zdjęcia, wywiad) i dobiera technologię", "planuje serię łączącą 2–3 technologie z uzasadnieniem kolejności", "wykonuje zabieg na modelce na wybranych urządzeniach z BHP", "uczciwie komunikuje, czego zabieg nie zastąpi (dieta, ruch, leczenie)"], "days": [{"t": "Harmonogram", "rows": [["9:00–10:30", "Problemy ciała", "cellulit, tkanka tłuszczowa, wiotkość, obrzęki; diagnoza i pomiary w gabinecie"], ["10:45–12:15", "Technologie", "infuzja tlenowa, sono + kawitacja, RF, darsonwal, elektrostymulacja, LED; przeciwwskazania"], ["12:15–12:45", "Łączenie technologii", "planowanie serii, kolejność, przykładowe protokoły; quiz"], ["13:30–16:30", "Praktyka", "stacje: każda uczestniczka wykonuje zabiegi na 3 urządzeniach"], ["16:30–17:00", "Zaliczenie", "plan terapii dla przypadku + lista kontrolna, zaświadczenia"]]}]}, "obs": {"cat": "zespol", "tag": "Zespół", "name": "Obsługa klientki w gabinecie", "sub": "Szkolenie dla zespołu gabinetu", "time": "4 h lub 7 h", "form": "warsztat i scenki, u Was w gabinecie", "price": "wycena", "intro": "Przyjeżdżamy do gabinetu. Opcjonalnie najpierw tajemnicza klientka, potem szkolenie zespołu na Waszych przykładach.", "who": "2–10 osób: recepcja, kosmetolożki, właścicielka", "req": "brak", "practice": "scenki na przykładach z Waszego gabinetu", "variants": "Standard 4 h; Pełny dzień 7 h; Pełny + tajemniczy klient przed szkoleniem; Szyty na miarę (wycena indywidualna)", "opis": "Obsługa, która zatrzymuje klientki – szkolenie dla zespołu gabinetu. Przyjeżdżamy do Twojego gabinetu. Na życzenie najpierw sprawdzamy obsługę jako tajemnicza klientka: telefon, wiadomość, wizyta. Potem szkolimy zespół na Twoich przykładach: pierwszy kontakt, konsultacja, rozmowa o cenie, reklamacje i opieka po zabiegu. Każdy uczestnik dostaje zaświadczenie, a gabinet spisany standard obsługi.", "ef": ["opisuje ścieżkę klientki od pierwszego kontaktu do wizyty kontrolnej i punkty, w których gabinet traci klientki", "prowadzi rozmowę telefoniczną i w wiadomościach wg standardu gabinetu", "przeprowadza konsultację: pytania o potrzeby, plan zabiegów, prezentacja ceny", "reaguje na obiekcje („drogo”, „zastanowię się”) i reklamacje bez konfliktu", "proponuje serię, pakiet i kolejną wizytę bez nachalności", "ocenia standard obsługi własnego gabinetu i proponuje 3 zmiany"], "days": [{"t": "Pełny dzień (7 h)", "rows": [["9:00–10:00", "Wyniki diagnozy", "raport z tajemniczego klienta, co działa, co nie"], ["10:00–11:30", "Pierwszy kontakt", "telefon, wiadomości, rezerwacja, przypomnienia; wzory zdań"], ["11:45–13:15", "Wizyta i konsultacja", "powitanie, wywiad, prezentacja zabiegu i ceny, zgody i RODO"], ["14:00–15:30", "Trudne sytuacje", "obiekcje, reklamacje, spóźnienia i odwołania, trudna klientka"], ["15:30–16:30", "Opieka po zabiegu", "zalecenia, kontakt po wizycie, opinie w internecie, powroty"], ["16:30–17:00", "Standard gabinetu", "spisanie 3 zmian, zaświadczenia"]]}]}, "onda": {"cat": "sprzet", "tag": "Sprzęt", "name": "Onda", "sub": "Szkolenie z urządzenia, 3 h", "time": "3 h", "form": "teoria, quiz, praktyka", "price": 1800, "intro": "Mikrofale Coolwaves na tkankę tłuszczową, cellulit i wiotkość.", "who": "gabinety, które mają urządzenie, kupują je lub zatrudniają nową osobę do jego obsługi", "req": "wykształcenie lub praktyka kosmetyczna", "practice": "zabieg na modelce pod okiem prowadzącej", "opis": "Onda – szkolenie z urządzenia, 3 h. Mikrofale Coolwaves na tkankę tłuszczową, cellulit i wiotkość. W trzy godziny poznasz zasadę działania, przeciwwskazania i protokoły, a potem wykonasz zabieg na modelce pod okiem prowadzącej. Kończysz zaświadczeniem. Łącz z innymi szkoleniami sprzętowymi w pakiecie.", "ef": ["wyjaśnia, jak technologia działa na tkanki", "wymienia wskazania i przeciwwskazania urządzenia", "kwalifikuje klientkę i dobiera protokół z instrukcji producenta", "wykonuje zabieg na modelce, obsługuje i dezynfekuje urządzenie", "informuje klientkę o liczbie zabiegów, odstępach i realnym efekcie"], "days": [{"t": "Przebieg (np. 9:00–12:00 lub 13:00–16:00)", "rows": [["0:00–1:15", "Teoria", "technologia, wskazania, przeciwwskazania, protokoły, łączenie z innymi zabiegami"], ["1:15–1:30", "Quiz", "10 pytań, w tym 3 krytyczne o przeciwwskazania"], ["1:30–2:45", "Praktyka", "pokaz, zabiegi uczestniczek na modelce, ustawienia, higiena"], ["2:45–3:00", "Zaliczenie", "lista kontrolna, zaświadczenie"]]}]}, "qmr": {"cat": "sprzet", "tag": "Sprzęt", "name": "QMR", "sub": "Szkolenie z urządzenia, 3 h", "time": "3 h", "form": "teoria, quiz, praktyka", "price": 1800, "intro": "Technologia QMR (kwantowy rezonans molekularny) na wiotkość, zmarszczki i blizny.", "who": "gabinety, które mają urządzenie, kupują je lub zatrudniają nową osobę do jego obsługi", "req": "wykształcenie lub praktyka kosmetyczna", "practice": "zabieg na modelce pod okiem prowadzącej", "opis": "QMR – szkolenie z urządzenia, 3 h. Technologia QMR (kwantowy rezonans molekularny) na wiotkość, zmarszczki i blizny. W trzy godziny poznasz zasadę działania, przeciwwskazania i protokoły, a potem wykonasz zabieg na modelce pod okiem prowadzącej. Kończysz zaświadczeniem. Łącz z innymi szkoleniami sprzętowymi w pakiecie.", "ef": ["wyjaśnia, jak technologia działa na tkanki", "wymienia wskazania i przeciwwskazania urządzenia", "kwalifikuje klientkę i dobiera protokół z instrukcji producenta", "wykonuje zabieg na modelce, obsługuje i dezynfekuje urządzenie", "informuje klientkę o liczbie zabiegów, odstępach i realnym efekcie"], "days": [{"t": "Przebieg (np. 9:00–12:00 lub 13:00–16:00)", "rows": [["0:00–1:15", "Teoria", "technologia, wskazania, przeciwwskazania, protokoły, łączenie z innymi zabiegami"], ["1:15–1:30", "Quiz", "10 pytań, w tym 3 krytyczne o przeciwwskazania"], ["1:30–2:45", "Praktyka", "pokaz, zabiegi uczestniczek na modelce, ustawienia, higiena"], ["2:45–3:00", "Zaliczenie", "lista kontrolna, zaświadczenie"]]}]}, "storz": {"cat": "sprzet", "tag": "Sprzęt", "name": "Storz", "sub": "Szkolenie z urządzenia, 3 h", "time": "3 h", "form": "teoria, quiz, praktyka", "price": 1800, "intro": "Fala akustyczna na cellulit, modelowanie sylwetki i ujędrnienie.", "who": "gabinety, które mają urządzenie, kupują je lub zatrudniają nową osobę do jego obsługi", "req": "wykształcenie lub praktyka kosmetyczna", "practice": "zabieg na modelce pod okiem prowadzącej", "opis": "Storz – szkolenie z urządzenia, 3 h. Fala akustyczna na cellulit, modelowanie sylwetki i ujędrnienie. W trzy godziny poznasz zasadę działania, przeciwwskazania i protokoły, a potem wykonasz zabieg na modelce pod okiem prowadzącej. Kończysz zaświadczeniem. Łącz z innymi szkoleniami sprzętowymi w pakiecie.", "ef": ["wyjaśnia, jak technologia działa na tkanki", "wymienia wskazania i przeciwwskazania urządzenia", "kwalifikuje klientkę i dobiera protokół z instrukcji producenta", "wykonuje zabieg na modelce, obsługuje i dezynfekuje urządzenie", "informuje klientkę o liczbie zabiegów, odstępach i realnym efekcie"], "days": [{"t": "Przebieg (np. 9:00–12:00 lub 13:00–16:00)", "rows": [["0:00–1:15", "Teoria", "technologia, wskazania, przeciwwskazania, protokoły, łączenie z innymi zabiegami"], ["1:15–1:30", "Quiz", "10 pytań, w tym 3 krytyczne o przeciwwskazania"], ["1:30–2:45", "Praktyka", "pokaz, zabiegi uczestniczek na modelce, ustawienia, higiena"], ["2:45–3:00", "Zaliczenie", "lista kontrolna, zaświadczenie"]]}]}, "krio": {"cat": "sprzet", "tag": "Sprzęt", "name": "Krio", "sub": "Szkolenie z urządzenia, 3 h", "time": "3 h", "form": "teoria, quiz, praktyka", "price": 1800, "intro": "Zabiegi z wykorzystaniem zimna. Dokładny zakres szkolenia potwierdzimy przy zapisie.", "who": "gabinety, które mają urządzenie, kupują je lub zatrudniają nową osobę do jego obsługi", "req": "wykształcenie lub praktyka kosmetyczna", "practice": "zabieg na modelce pod okiem prowadzącej", "opis": "Krio – szkolenie z urządzenia, 3 h. Zabiegi z wykorzystaniem zimna. Dokładny zakres szkolenia potwierdzimy przy zapisie. W trzy godziny poznasz zasadę działania, przeciwwskazania i protokoły, a potem wykonasz zabieg na modelce pod okiem prowadzącej. Kończysz zaświadczeniem. Łącz z innymi szkoleniami sprzętowymi w pakiecie.", "ef": ["wyjaśnia, jak technologia działa na tkanki", "wymienia wskazania i przeciwwskazania urządzenia", "kwalifikuje klientkę i dobiera protokół z instrukcji producenta", "wykonuje zabieg na modelce, obsługuje i dezynfekuje urządzenie", "informuje klientkę o liczbie zabiegów, odstępach i realnym efekcie"], "days": [{"t": "Przebieg (np. 9:00–12:00 lub 13:00–16:00)", "rows": [["0:00–1:15", "Teoria", "technologia, wskazania, przeciwwskazania, protokoły, łączenie z innymi zabiegami"], ["1:15–1:30", "Quiz", "10 pytań, w tym 3 krytyczne o przeciwwskazania"], ["1:30–2:45", "Praktyka", "pokaz, zabiegi uczestniczek na modelce, ustawienia, higiena"], ["2:45–3:00", "Zaliczenie", "lista kontrolna, zaświadczenie"]]}]}, "endermologia": {"cat": "sprzet", "tag": "Sprzęt", "name": "Endermologia", "sub": "Szkolenie z urządzenia, 3 h", "time": "3 h", "form": "teoria, quiz, praktyka", "price": 1800, "intro": "Mechaniczna stymulacja tkanek na cellulit, uporczywą tkankę tłuszczową i jędrność skóry.", "who": "gabinety, które mają urządzenie, kupują je lub zatrudniają nową osobę do jego obsługi", "req": "wykształcenie lub praktyka kosmetyczna", "practice": "zabieg na modelce pod okiem prowadzącej", "opis": "Endermologia – szkolenie z urządzenia, 3 h. Mechaniczna stymulacja tkanek na cellulit, uporczywą tkankę tłuszczową i jędrność skóry. W trzy godziny poznasz zasadę działania, przeciwwskazania i protokoły, a potem wykonasz zabieg na modelce pod okiem prowadzącej. Kończysz zaświadczeniem. Łącz z innymi szkoleniami sprzętowymi w pakiecie.", "ef": ["wyjaśnia, jak technologia działa na tkanki", "wymienia wskazania i przeciwwskazania urządzenia", "kwalifikuje klientkę i dobiera protokół z instrukcji producenta", "wykonuje zabieg na modelce, obsługuje i dezynfekuje urządzenie", "informuje klientkę o liczbie zabiegów, odstępach i realnym efekcie"], "days": [{"t": "Przebieg (np. 9:00–12:00 lub 13:00–16:00)", "rows": [["0:00–1:15", "Teoria", "technologia, wskazania, przeciwwskazania, protokoły, łączenie z innymi zabiegami"], ["1:15–1:30", "Quiz", "10 pytań, w tym 3 krytyczne o przeciwwskazania"], ["1:30–2:45", "Praktyka", "pokaz, zabiegi uczestniczek na modelce, ustawienia, higiena"], ["2:45–3:00", "Zaliczenie", "lista kontrolna, zaświadczenie"]]}]}};
+const T=Object.entries(D).map(([id,t])=>({id,...t}));
+const CATS=[['all','Wszystkie'],['laser','Laser i IPL'],['cialo','Ciało'],['sprzet','Sprzęt, 3 h'],['zespol','Dla zespołu']];
+const $=s=>document.querySelector(s);
+const paid=t=>typeof t.price==='number';
+const priceHtml=t=>paid(t)?`<span class="price">${t.price} zł</span>`:t.price==='wycena'?'<span class="price tbd">wycena indywidualna</span>':'<span class="price tbd">cena do ustalenia</span>';
+const card=t=>`<article class="card" data-cat="${t.cat}"><span class="tag">${t.tag}</span><h3><a class="cl" href="#s-${t.id}">${t.name}</a></h3><div class="meta"><span>${t.time}</span><span>${t.form}</span></div><p style="margin:0">${t.intro}</p><a class="more" href="#s-${t.id}">Program, harmonogram i szczegóły</a><div class="foot">${priceHtml(t)}<a class="btn${paid(t)?'':' ghost'}" href="#zapisy" data-pick="${t.id}">${paid(t)?'Zapisz się i zapłać':'Zapytaj o termin'}</a></div></article>`;
+$('#cards').innerHTML=T.map(card).join('');
+$('#filters').innerHTML=CATS.map(([k,l],i)=>`<button type="button" data-f="${k}" aria-pressed="${i===0}">${l}</button>`).join('');
+$('#filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('.card').forEach(c=>{c.hidden=!(b.dataset.f==='all'||c.dataset.cat===b.dataset.f)})});
+const dev=T.filter(paid);
+$('#ptable').innerHTML=dev.map(t=>`<tr><td>${t.name}</td><td>${t.time}</td><td class="num">${t.price} zł</td></tr>`).join('');
+$('#calc').innerHTML=dev.map(t=>`<label><input type="checkbox" value="${t.id}" id="c-${t.id}"> ${t.name}</label>`).join('');
+const PR=1800;const pack=n=>n*PR;
+const calc=()=>{const sel=[...document.querySelectorAll('#calc input:checked')];const n=sel.length;const p=pack(n);
+ $('#tlabel').textContent=n===0?'Wybierz szkolenia':n===1?'1 szkolenie':`Pakiet ${n} szkoleń`;
+ $('#tsum').textContent=p+' zł';
+ $('#tsave').textContent=n>1?'Cena przed rabatem pakietowym. Rabat za pakiet: do ustalenia.':'';return sel.map(i=>i.value)};
+$('#calc').addEventListener('change',calc);calc();
+const sel=$('#training');
+sel.innerHTML=T.map(t=>`<option value="${t.id}">${t.name}${paid(t)?' – '+t.price+' zł':''}</option>`).join('')+'<option value="pakiet">Pakiet szkoleń ze sprzętu</option>';
+let packSel=[];
+const mode=()=>{const v=sel.value;const t=T.find(x=>x.id===v);let txt,btn;
+ if(v==='pakiet'){const p=pack(packSel.length);txt=packSel.length?`Pakiet: ${packSel.map(id=>T.find(x=>x.id===id).name).join(', ')}. Do zapłaty ${p} zł online po wysłaniu (przed rabatem pakietowym).`:'Zaznacz szkolenia w kalkulatorze pakietu powyżej.';btn=!packSel.length?'Wyślij zapytanie':'Przejdź do płatności'}
+ else if(paid(t)){txt=`Płatność online ${t.price} zł zaraz po wysłaniu formularza. Termin potwierdzimy mailowo.`;btn='Przejdź do płatności'}
+ else{txt='Bez płatności teraz. Oddzwonimy z terminem i ceną.';btn='Wyślij zapytanie'}
+ $('#mode').textContent=txt;$('#submit').textContent=btn};
+sel.addEventListener('change',mode);
+const who=()=>{const pri=$('#who-pri').checked;$('#niplab').firstChild.textContent=pri?'NIP (niewymagany)':'NIP do faktury'};
+document.querySelectorAll('input[name=who]').forEach(r=>r.addEventListener('change',who));
+document.addEventListener('click',e=>{const a=e.target.closest('[data-pick]');if(a){sel.value=a.dataset.pick;mode()}});
+$('#calcgo').addEventListener('click',()=>{packSel=calc();if(!packSel.length)return;sel.value=packSel.length===1?packSel[0]:'pakiet';mode();$('#zapisy').scrollIntoView()});
+$('#f').addEventListener('submit',e=>{e.preventDefault();const miss=['name','phone','email'].filter(id=>!$('#'+id).value.trim());
+ if(miss.length||!$('#rodo').checked){$('#err').textContent='Uzupełnij imię, telefon, e-mail i zaznacz zgodę.';return}
+ if(!/^\S+@\S+\.\S+$/.test($('#email').value)){$('#err').textContent='Sprawdź adres e-mail.';return}
+ $('#err').textContent='';const pay=$('#submit').textContent==='Przejdź do płatności';
+ const box=document.createElement('div');box.className='done';
+ const h=document.createElement('h3');h.textContent=pay?'Tu nastąpi przejście do płatności':'Dziękujemy za zgłoszenie';
+ const p=document.createElement('p');p.style.marginTop='10px';p.textContent=(pay?'W gotowej stronie w tym miejscu otworzy się bramka płatności (np. Przelewy24). ':'W gotowej stronie zgłoszenie trafi na Wasz e-mail. ')+'To wersja podglądowa, więc nic nie zostało wysłane ani pobrane.';
+ const b=document.createElement('button');b.className='btn ghost';b.type='button';b.textContent='Wróć do formularza';b.addEventListener('click',()=>{box.replaceWith($('#f'));$('#f').hidden=false});
+ box.append(h,p,b);$('#f').hidden=true;$('#formbox').append(box)});
+
+const COURSE='https://claude.ai/artifact/9wi8G74VSL9hAxoijni5bu';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sub=t=>`<a class="back" href="#szkolenia">← Wszystkie szkolenia</a>
+<div class="subhead"><div><span class="tag">${esc(t.tag)} · ${esc(t.sub)}</span><h1>${esc(t.name)}</h1><p class="lead">${esc(t.opis)}</p>
+<div class="cta" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px"><a class="btn" href="#zapisy" data-pick="${t.id}">${paid(t)?'Zapisz się i zapłać':'Zapytaj o termin'}</a><a class="btn ghost" href="${COURSE}" target="_blank" rel="noopener">Kurs przygotowawczy online</a></div></div>
+<dl class="kv"><div><dt>Cena</dt><dd>${priceHtml(t)}</dd></div><div><dt>Czas</dt><dd>${esc(t.time)}</dd></div><div><dt>Forma</dt><dd>${esc(t.form)}</dd></div><div><dt>Dla kogo</dt><dd>${esc(t.who)}</dd></div><div><dt>Wymagania</dt><dd>${esc(t.req)}</dd></div><div><dt>Praktyka</dt><dd>${esc(t.practice)}</dd></div>${t.variants?`<div><dt>Warianty</dt><dd>${esc(t.variants)}</dd></div>`:''}<div><dt>Miejsce</dt><dd>${t.id==='obs'?'u Was w gabinecie lub w Bielsku-Białej':'ul. Broniewskiego 39, Bielsko-Biała'}</dd></div></dl></div>
+<div class="subgrid"><div><h2>Po szkoleniu potrafisz</h2><ul class="ef">${t.ef.map(e=>`<li>${esc(e[0].toUpperCase()+e.slice(1))}</li>`).join('')}</ul>
+<p class="cert">Szkolenie kończy się zaświadczeniem o ukończeniu, z listą efektów i liczbą godzin. Warunki: pełna obecność, test i zaliczone zadanie praktyczne. Zaświadczenie nie nadaje uprawnień zawodowych. Uczestnik odpowiada za stosowanie urządzeń zgodnie z instrukcją producenta i przepisami.</p></div>
+<div><h2>Harmonogram</h2>${t.days.map(d=>`<div class="day"><h3>${esc(d.t)}</h3><div class="scroll"><table class="stack"><thead><tr><th>Godz.</th><th>Blok</th><th>Treści</th></tr></thead><tbody>${d.rows.map(r=>`<tr><td data-l="Godz.">${esc(r[0])}</td><td data-l="Blok">${esc(r[1])}</td><td data-l="Treści">${esc(r[2])}</td></tr>`).join('')}</tbody></table></div></div>`).join('')}</div></div>`;
+const route=()=>{const k=location.hash.slice(1);const t=k.startsWith('s-')&&D[k.slice(2)];
+ document.body.classList.toggle('on-sub',!!t);$('#view').hidden=!t;
+ if(t){$('#vw').innerHTML=sub({id:k.slice(2),...t});document.title=t.name+' – szkolenie';window.scrollTo(0,0)}
+ else{document.title='Szkolenia kosmetologiczne';const el=k&&document.getElementById(k);if(el)el.scrollIntoView()}};
+addEventListener('hashchange',route);route();
+mode();who();
+const s=$('#skin');
+const fol=[[120,.08],[300,-.12],[470,.05],[640,-.06],[820,.1],[1000,-.04],[1120,.12]];
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const fat=Array.from({length:34},(_,i)=>{const x=i*37+rnd()*20,y=330+rnd()*60,r=18+rnd()*16;return`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${r.toFixed(0)}" fill="url(#fat)" stroke="var(--line)" stroke-width="1.5"/>`}).join('');
+const follicles=fol.map(([x,a],i)=>{const tx=x+a*300;const hit=i===3;return`<g><path d="M${x} 150 Q ${x+a*80} 210 ${tx} 275" fill="none" stroke="${hit?'#3b1d16':'#6b3b2c'}" stroke-width="5" stroke-linecap="round"/><path d="M${x} 150 Q ${x-a*40} 110 ${x-a*90+ (i%2?18:-18)} 52" fill="none" stroke="#4a2a20" stroke-width="3.5" stroke-linecap="round"/><ellipse cx="${tx}" cy="282" rx="13" ry="17" fill="${hit?'#ff9a6e':'#c98670'}" stroke="#8a4a38" stroke-width="2"/>${hit?`<circle class="pulse" cx="${tx}" cy="282" r="34" fill="url(#glow)"/>`:''}</g>`}).join('');
+const hx=fol[3][0]+fol[3][1]*300;
+s.innerHTML=`<defs>
+<linearGradient id="derm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7cfc2"/><stop offset="1" stop-color="#eeb4a4"/></linearGradient>
+<linearGradient id="epi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde4da"/><stop offset="1" stop-color="#f6d0c3"/></linearGradient>
+<radialGradient id="fat" cx=".35" cy=".35"><stop offset="0" stop-color="#fff6d8"/><stop offset="1" stop-color="#f3dc9e"/></radialGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#fff3c4" stop-opacity="1"/><stop offset=".45" stop-color="#ff8a5c" stop-opacity=".8"/><stop offset="1" stop-color="#ff5a3c" stop-opacity="0"/></radialGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5a3c" stop-opacity=".95"/><stop offset="1" stop-color="#ff8a5c" stop-opacity=".35"/></linearGradient>
+<linearGradient id="hp" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f4eef0"/><stop offset=".55" stop-color="#ffffff"/><stop offset="1" stop-color="#cdbfc4"/></linearGradient>
+</defs>
+<rect x="0" y="300" width="1200" height="100" fill="#f9eccb"/>${fat}
+<path d="M0 168 C 200 158 400 176 600 166 S 1000 158 1200 170 L1200 318 C 900 310 600 326 300 316 S 0 320 0 320 Z" fill="url(#derm)"/>
+<path d="M0 150 C 200 140 400 158 600 148 S 1000 140 1200 152 L1200 172 C 1000 160 800 176 600 168 S 200 160 0 172 Z" fill="url(#epi)" stroke="#e7b3a3" stroke-width="1"/>
+${follicles}
+<path d="M${hx-26} 40 L${hx+26} 40 L${hx+12} 282 L${hx-12} 282 Z" fill="url(#beam)" opacity=".75"/>
+<g transform="translate(${hx} 0)"><rect x="-60" y="-120" width="120" height="150" rx="26" fill="url(#hp)" stroke="#bfaab2" stroke-width="2"/><rect x="-34" y="28" width="68" height="16" rx="5" fill="#5a1834"/><rect x="-26" y="-90" width="52" height="8" rx="4" fill="#e8492c"/></g>
+<g font-family="Figtree,sans-serif" font-size="15" fill="#6d5961" style="paint-order:stroke;stroke:#fff8f5;stroke-width:4px">
+<text x="24" y="140">naskórek</text><text x="24" y="240">skóra właściwa</text><text x="24" y="390">tkanka tłuszczowa</text></g>`;
+}
+</script>
+</body>
+</html>
