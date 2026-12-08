@@ -1,27 +1,27 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
-<meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
+<meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kurs przygotowawczy</title>
 <meta name="claude:search" content="Kurs online do przeczytania przed szkoleniem kosmetologicznym: skóra i włos, fototypy, fizyka światła i lasera, przeciwwskazania, BHP, dokumentacja, a także wprowadzenia do depilacji laserowej, IPL, lasera frakcyjnego, zabiegów na ciało, urządzeń i obsługi klientki. Uczestniczka wybiera swoje szkolenie, czyta moduły, zaznacza postęp i na końcu rozwiązuje test z przypadkami klientek, z oceną i wyjaśnieniami opartymi na badaniach. Jasna strona z ilustracją przekroju skóry, skalą fal światła i słowniczkiem.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday learning, calm and clinical: a reader prepared by trainers for trainees
    IDEA a printed course workbook: chapters, margin notes, self-check questions, a glossary at the back
    PICTURE the route of the chosen training: modules as stations, filled as you finish them
    COLOUR white ground, deep berry header band, blush notes, coral accent for what matters (same family as the training site)
-   TYPE Fraunces display + Figtree text
+   TYPE Figtree (jak na stronie szkoleń)
    LAYOUT berry band with title, training picker and route; below a sticky chapter list at left and reading column at right; one column on phones */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#160c11);--ink:light-dark(#24141b,#f6eaee);--mute:light-dark(#6d5961,#c4aeb7);--berry:light-dark(#5a1834,#3a0f22);--on:#fbeef2;--blush:light-dark(#fbebe5,#26151c);--line:light-dark(#ecd9d6,#3a2630);--coral:light-dark(#d63f22,#ff7a5f);--ok:light-dark(#1f7a4a,#5fd39a);--card:light-dark(#ffffff,#1e1117)}
+:root{color-scheme:light dark;--bg:light-dark(#f5f6f9,#12151c);--ink:light-dark(#1c2130,#eceef4);--mute:light-dark(#5d6577,#a9b0c0);--berry:light-dark(#4f586b,#1b202b);--on:#f3f5f9;--blush:light-dark(#e7eaf0,#1a1e28);--line:light-dark(#d9dde6,#2c3240);--coral:light-dark(#b5473b,#ff8f78);--ok:light-dark(#2d7a55,#6fd3a2);--card:light-dark(#ffffff,#181c25)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
-h1{font-size:clamp(34px,5vw,52px)}
+h1,h2,h3{font-family:Figtree,system-ui,sans-serif;font-weight:400;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5vw,52px);font-weight:300}
 h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:6px}
 h3{font-size:21px;margin:28px 0 8px}
 p{margin:0 0 14px}
@@ -38,10 +38,10 @@ header .lead{font-size:18px;opacity:.88;max-width:60ch;margin-top:12px}
 .pick p{font-weight:600;margin-bottom:8px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{font:inherit;font-size:15px;min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid color-mix(in srgb,var(--on) 40%,transparent);background:transparent;color:var(--on);cursor:pointer}
-.chip[aria-pressed=true]{background:var(--on);color:#5a1834;border-color:var(--on);font-weight:700}
+.chip[aria-pressed=true]{background:var(--on);color:#4f586b;border-color:var(--on);font-weight:700}
 .chip:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
 .route{margin-top:28px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center}
-.score{font-family:Fraunces,Georgia,serif;font-size:clamp(44px,6vw,72px);line-height:1;white-space:nowrap}
+.score{font-family:Figtree,system-ui,sans-serif;font-weight:300;font-size:clamp(44px,6vw,72px);line-height:1;white-space:nowrap}
 .score small{display:block;font:500 15px/1.3 Figtree,sans-serif;opacity:.85;margin-top:6px}
 .stops{display:flex;overflow-x:auto;padding:6px 2px 10px;gap:0}
 .stop{flex:1 0 108px;position:relative;text-align:center;text-decoration:none;color:var(--on);font-size:14px;line-height:1.3;padding:0 4px}
@@ -49,7 +49,7 @@ header .lead{font-size:18px;opacity:.88;max-width:60ch;margin-top:12px}
 .stop:first-child::before{display:none}
 .stop.done::before{background:var(--on)}
 .dot{position:relative;display:grid;place-items:center;width:40px;height:40px;margin:0 auto 8px;border-radius:50%;border:3px solid color-mix(in srgb,var(--on) 55%,transparent);background:var(--berry);font-weight:700}
-.stop.done .dot{background:var(--on);border-color:var(--on);color:#5a1834}
+.stop.done .dot{background:var(--on);border-color:var(--on);color:#4f586b}
 .stop:hover .dot{border-color:var(--on)}
 .layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:48px;align-items:start}
 aside{position:sticky;top:16px;font-size:15px}
@@ -69,7 +69,7 @@ main{max-width:760px}
 .chipsep{flex-basis:100%;font-size:14px;opacity:.85;margin-top:6px}
 .opt{display:none;background:var(--blush);border-radius:6px;padding:1px 8px;margin-left:6px;font-size:13px}
 .note{background:var(--blush);border-radius:12px;padding:16px 20px;margin:20px 0}
-.note strong:first-child{display:block;font-family:Fraunces,Georgia,serif;font-size:18px;margin-bottom:4px}
+.note strong:first-child{display:block;font-family:Figtree,system-ui,sans-serif;font-weight:300;font-size:18px;margin-bottom:4px}
 .note ul{margin-bottom:0}
 .tw{overflow-x:auto;margin:16px 0}
 table{border-collapse:collapse;width:100%;font-size:15px}
@@ -105,7 +105,7 @@ th{font-weight:700;border-bottom:2px solid var(--ink)}
 .prog{height:6px;border-radius:3px;background:var(--line);margin:0 0 16px;overflow:hidden}
 .prog i{display:block;height:100%;background:var(--coral)}
 .grade{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;background:var(--berry);color:var(--on);border-radius:14px;padding:22px}
-.grade b{font-family:Fraunces,Georgia,serif;font-size:clamp(56px,8vw,84px);line-height:1}
+.grade b{font-family:Figtree,system-ui,sans-serif;font-weight:300;font-size:clamp(56px,8vw,84px);line-height:1}
 .grade p{margin:0}
 .pro{border:2px dashed var(--coral);border-radius:14px;padding:16px 20px;margin:20px 0}
 .rv{border-top:1px solid var(--line);padding:16px 0}
@@ -124,6 +124,17 @@ footer p{max-width:70ch}
 @media(max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}aside{position:static}aside ol{columns:2;column-gap:16px}}
 @media(max-width:600px){.route{grid-template-columns:minmax(0,1fr)}aside ol{columns:1}dl{grid-template-columns:minmax(0,1fr)}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.stack td::before{content:attr(data-l) ": ";font-weight:700}.mk{font-size:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.ill img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;background:#fff;border-radius:8px}
+.ill img.tall{max-height:620px}
+.ill img.mid{max-height:300px}
+.figrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;align-items:end;background:#fff;border-radius:8px;padding:12px}
+.figrow figure{margin:0}
+.figrow img,.ill .figrow img.tall{max-height:230px;border-radius:0}
+.figrow figcaption{font-size:13px;color:#4f586b;margin-top:6px;text-align:center}
+.legend{columns:2 220px;column-gap:28px;font-size:14px;color:var(--ink);margin:10px 0 6px;padding-left:22px}
+.legend li{break-inside:avoid;margin-bottom:3px}
+.credit{display:block;font-size:12px;color:var(--mute);margin-top:6px}
 </style>
 </head>
 <body>
@@ -182,6 +193,7 @@ footer p{max-width:70ch}
  <h3>Laser i IPL: dwa sposoby wytwarzania światła</h3>
  <p><strong>Laser</strong> daje światło o jednej długości fali (monochromatyczne), uporządkowane (spójne) i skupione w wiązkę. Cała energia trafia więc w jeden, wybrany zakres pochłaniania. <strong>IPL</strong> (intensywne światło impulsowe) to lampa błyskowa o szerokim widmie: filtr odcina krótsze fale, a reszta, w depilacji zwykle od ok. 600–650 do ok. 1200 nm, trafia na skórę <span class="v" title="Zakres filtrów zależy od urządzenia i jego instrukcji">⚠</span>. IPL nie jest laserem, choć działa według tej samej zasady. Konkretne urządzenia porównuje następny moduł.</p>
 
+ <figure class="fig ill"><div class="figrow"><figure><img src="img/melanocyt.svg" alt="Melanocyt z wypustkami wypełnionymi ziarnami melaniny" loading="lazy"><figcaption>Melanocyt: wypustkami przekazuje ziarna melaniny</figcaption></figure><figure><img src="img/keratynocyt.svg" alt="Keratynocyt, komórka naskórka" loading="lazy"><figcaption>Keratynocyt: odbiera melaninę, która osłania jądro komórki przed UV</figcaption></figure></div><figcaption>Jeden melanocyt zaopatruje w melaninę kilkadziesiąt keratynocytów. Im więcej melaniny w naskórku, tym więcej światła pochłania skóra, zanim dotrze ono do celu. <span class="credit">Ilustracje: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, pobrane z biblioteki Bioicons; numeracja i opisy po polsku dodane do kursu.</span></figcaption></figure>
  <h3>Chromofory, czyli kto pochłania światło</h3>
  <p>Światło działa tylko tam, gdzie zostanie pochłonięte. Substancję, która je pochłania, nazywamy chromoforem. W depilacji liczą się trzy:</p>
  <ul>
@@ -365,6 +377,7 @@ footer p{max-width:70ch}
   <figcaption>Uproszczony przekrój. Cebulka włosa w fazie wzrostu leży głęboko w skórze właściwej, często na granicy z tkanką podskórną. Komórki macierzyste w wybrzuszeniu i brodawka to właściwy cel zabiegu; melanina w łodydze i cebulce przekazuje im ciepło.</figcaption>
  </figure>
 
+ <figure class="fig ill"><img src="img/skora-przekroj.svg" alt="Przekrój skóry z numerami: naskórek, warstwa podstawna, skóra właściwa, tkanka podskórna, mieszek włosowy, gruczoł łojowy, gruczoł potowy, naczynia krwionośne, receptory czuciowe" loading="lazy" width="577" height="556"><figcaption>Budowa skóry: włos rośnie z mieszka, który sięga skóry właściwej, a często tkanki podskórnej<ol class="legend"><li>Naskórek, na powierzchni warstwa rogowa</li><li>Warstwa podstawna naskórka z melanocytami, które wytwarzają melaninę</li><li>Skóra właściwa: kolagen, elastyna, naczynia i nerwy</li><li>Tkanka podskórna (tłuszczowa)</li><li>Mieszek włosowy z włosem</li><li>Gruczoł łojowy</li><li>Gruczoł potowy</li><li>Naczynia krwionośne: tętniczki (czerwone) i żyłki (niebieskie)</li><li>Receptory czuciowe i zakończenia nerwowe</li></ol><span class="credit">Ilustracje: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, pobrane z biblioteki Bioicons; numeracja i opisy po polsku dodane do kursu.</span></figcaption></figure>
  <h3>Trzy warstwy z punktu widzenia depilacji</h3>
  <ul>
   <li><strong>Naskórek</strong> to cienka warstwa ochronna. W jego warstwie podstawnej leżą melanocyty, które produkują melaninę. Dla Ciebie to najważniejsza informacja o naskórku: im ciemniejsza skóra lub opalenizna, tym więcej melaniny między głowicą a mieszkiem i tym większe ryzyko oparzenia, przebarwienia lub odbarwienia.</li>
@@ -372,6 +385,7 @@ footer p{max-width:70ch}
   <li><strong>Tkanka podskórna</strong> to głównie komórki tłuszczowe. Cebulki grubych włosów (pachy, bikini, broda u mężczyzn) sięgają jej granicy, a to wymaga fali, która dociera głęboko.</li>
  </ul>
 
+ <figure class="fig ill"><img src="img/mieszek-wlosowy.svg" alt="Mieszek włosowy w przekroju z numerami: łodyga włosa, pochewki, ściana mieszka, melanocyty, brodawka, naczynia" loading="lazy" width="188" height="548" class="tall"><figcaption>Mieszek włosowy w fazie wzrostu (anagenu), warstwy rozsunięte jak w lunecie<ol class="legend"><li>Łodyga włosa: rdzeń (szary) i kora (żółta)</li><li>Pochewki otaczające włos w mieszku</li><li>Ściana mieszka w opuszce</li><li>Melanocyty opuszki: przekazują melaninę do komórek włosa; to główny cel światła w depilacji</li><li>Brodawka włosa: odżywia macierz i odpowiada za odrost</li><li>Naczynia krwionośne brodawki</li></ol>Żółte komórki wypełniające opuszkę to macierz włosa, czyli dzielące się komórki, z których rośnie włos. <span class="credit">Ilustracje: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, pobrane z biblioteki Bioicons; numeracja i opisy po polsku dodane do kursu.</span></figcaption></figure>
  <h3>Budowa włosa i mieszka</h3>
  <p>Widoczna część włosa to <strong>łodyga</strong>. Pod skórą tkwi <strong>korzeń</strong> w mieszku, zakończony <strong>cebulką</strong>. U podstawy cebulki leży <strong>brodawka</strong>, czyli skupisko naczyń i komórek, które odżywiają i „sterują” wzrostem. W cebulce pracują melanocyty, które barwią rosnący włos. W górnej części mieszka, mniej więcej na wysokości przyczepu mięśnia przywłośnego, leży <strong>wybrzuszenie</strong> z komórkami macierzystymi; z nich mieszek odbudowuje się w każdym nowym cyklu.</p>
  <p>Celem depilacji jest uszkodzenie komórek macierzystych i brodawki tak, żeby mieszek nie wytworzył już grubego włosa albo wytworzył cieńszy i jaśniejszy. Same te komórki mają mało barwnika, więc ciepło musi do nich dojść od melaniny włosa. Wniosek praktyczny: <strong>bez barwnika we włosie nie ma „anteny”</strong>, a bez włosa w mieszku (po wosku albo pęsecie) też nie.</p>
@@ -698,6 +712,7 @@ footer p{max-width:70ch}
   <tr><td>błysk lub ból oka, światłowstręt, zaburzenia widzenia</td><td>możliwy uraz oka</td><td>przerywasz, pilnie do okulisty lub na SOR</td></tr>
  </tbody></table></div>
 
+ <figure class="fig ill"><div class="figrow"><figure><img src="img/skora-zdrowa.svg" alt="Skóra zdrowa w przekroju" loading="lazy"><figcaption>Skóra zdrowa</figcaption></figure><figure><img src="img/oparzenie-1.svg" alt="Oparzenie pierwszego stopnia: zaczerwienienie naskórka" loading="lazy"><figcaption>I stopień: rumień, ból, tylko naskórek</figcaption></figure><figure><img src="img/oparzenie-2.svg" alt="Oparzenie drugiego stopnia: pęcherz z płynem nad skórą właściwą" loading="lazy"><figcaption>II stopień: pęcherz, uszkodzona też skóra właściwa</figcaption></figure><figure><img src="img/oparzenie-3.svg" alt="Oparzenie trzeciego stopnia: zniszczona skóra do tkanki podskórnej" loading="lazy"><figcaption>III stopień: zniszczenie całej grubości skóry</figcaption></figure></div><figcaption>Głębokość oparzenia decyduje o postępowaniu. Pęcherz oznacza, że ciepło sięgnęło głębiej niż naskórek: nie przebijasz go i kierujesz klientkę do lekarza. <span class="credit">Ilustracje: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, pobrane z biblioteki Bioicons; numeracja i opisy po polsku dodane do kursu.</span></figcaption></figure>
  <h3>Pierwsze minuty</h3>
  <ol>
   <li>Przerwij zabieg i wyłącz emisję (tryb czuwania).</li>
@@ -917,6 +932,7 @@ footer p{max-width:70ch}
  <p class="meta">9 min czytania</p>
  <p>Blok M4 to scenariusz na sytuację, której każda z nas wolałaby uniknąć: coś poszło nie tak. Liczy się to, co zrobisz w pierwszych minutach, co powiesz klientce, kiedy i do kogo ją skierujesz i jak to udokumentujesz. Dobre postępowanie po powikłaniu często decyduje o tym, czy klientka wróci, czy pójdzie do sądu.</p>
 
+ <figure class="fig ill"><div class="figrow"><figure><img src="img/skora-zdrowa.svg" alt="Skóra zdrowa w przekroju" loading="lazy"><figcaption>Skóra zdrowa</figcaption></figure><figure><img src="img/oparzenie-1.svg" alt="Oparzenie pierwszego stopnia: zaczerwienienie naskórka" loading="lazy"><figcaption>I stopień: rumień, ból, tylko naskórek</figcaption></figure><figure><img src="img/oparzenie-2.svg" alt="Oparzenie drugiego stopnia: pęcherz z płynem nad skórą właściwą" loading="lazy"><figcaption>II stopień: pęcherz, uszkodzona też skóra właściwa</figcaption></figure><figure><img src="img/oparzenie-3.svg" alt="Oparzenie trzeciego stopnia: zniszczona skóra do tkanki podskórnej" loading="lazy"><figcaption>III stopień: zniszczenie całej grubości skóry</figcaption></figure></div><figcaption>Głębokość oparzenia decyduje o postępowaniu. Pęcherz oznacza, że ciepło sięgnęło głębiej niż naskórek: nie przebijasz go i kierujesz klientkę do lekarza. <span class="credit">Ilustracje: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, pobrane z biblioteki Bioicons; numeracja i opisy po polsku dodane do kursu.</span></figcaption></figure>
  <h3>Pierwsze 30 minut</h3>
  <ol>
   <li><strong>Stop.</strong> Przerywasz zabieg, urządzenie w tryb czuwania. Nie kończysz „tylko tego kawałka”.</li>
@@ -1294,6 +1310,7 @@ footer p{max-width:70ch}
  <p class="meta">13 min czytania</p>
  <p>IPL działa na dwa piętra skóry: na naskórek, gdzie leży pigment plam soczewicowatych i piegów, oraz na górną część skóry właściwej, gdzie biegną naczynka. Jeśli wiesz, co leży na jakiej głębokości i ile melaniny ma skóra klientki, zrozumiesz, dlaczego u jednej osoby zabieg daje piękny efekt, a u innej te same ustawienia zostawiają przebarwienie.</p>
 
+ <figure class="fig ill"><img src="img/skora-przekroj.svg" alt="Przekrój skóry z numerami: naskórek, warstwa podstawna, skóra właściwa, tkanka podskórna, mieszek włosowy, gruczoł łojowy, gruczoł potowy, naczynia krwionośne, receptory czuciowe" loading="lazy" width="577" height="556"><figcaption>Budowa skóry: przebarwienia leżą w naskórku (2), naczynka w skórze właściwej (8)<ol class="legend"><li>Naskórek, na powierzchni warstwa rogowa</li><li>Warstwa podstawna naskórka z melanocytami, które wytwarzają melaninę</li><li>Skóra właściwa: kolagen, elastyna, naczynia i nerwy</li><li>Tkanka podskórna (tłuszczowa)</li><li>Mieszek włosowy z włosem</li><li>Gruczoł łojowy</li><li>Gruczoł potowy</li><li>Naczynia krwionośne: tętniczki (czerwone) i żyłki (niebieskie)</li><li>Receptory czuciowe i zakończenia nerwowe</li></ol><span class="credit">Ilustracje: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, pobrane z biblioteki Bioicons; numeracja i opisy po polsku dodane do kursu.</span></figcaption></figure>
  <h3>Naskórek i melanocyty</h3>
  <p>Naskórek to kilka warstw komórek (keratynocytów), które powstają w warstwie podstawnej i w ciągu kilku tygodni wędrują ku powierzchni, by złuszczyć się jako warstwa rogowa <span class="v" title="Czas odnowy naskórka podaje się różnie, ok. 4 tygodni; z wiekiem dłużej">⚠</span>. Z wiekiem ta odnowa zwalnia. W warstwie podstawnej, między keratynocytami, leżą <strong>melanocyty</strong>: komórki, które wytwarzają melaninę i przekazują ją sąsiednim keratynocytom w ziarnach (melanosomach). U osób o jasnej i ciemnej karnacji melanocytów jest podobnie dużo; różni się ich aktywność oraz ilość i rodzaj wytwarzanej melaniny <span class="v" title="Do omówienia z prowadzącą">⚠</span>.</p>
  <p>Dla IPL ważne są trzy rzeczy:</p>
@@ -1303,6 +1320,7 @@ footer p{max-width:70ch}
   <li>Melanina pochłonięta w naskórku zamienia się w ciepło, a ciepło i stan zapalny pobudzają melanocyty. Tak powstaje przebarwienie pozapalne.</li>
  </ul>
 
+ <figure class="fig ill"><div class="figrow"><figure><img src="img/melanocyt.svg" alt="Melanocyt z wypustkami wypełnionymi ziarnami melaniny" loading="lazy"><figcaption>Melanocyt: wypustkami przekazuje ziarna melaniny</figcaption></figure><figure><img src="img/keratynocyt.svg" alt="Keratynocyt, komórka naskórka" loading="lazy"><figcaption>Keratynocyt: odbiera melaninę, która osłania jądro komórki przed UV</figcaption></figure></div><figcaption>Jeden melanocyt zaopatruje w melaninę kilkadziesiąt keratynocytów. Im więcej melaniny w naskórku, tym więcej światła pochłania skóra, zanim dotrze ono do celu. <span class="credit">Ilustracje: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, pobrane z biblioteki Bioicons; numeracja i opisy po polsku dodane do kursu.</span></figcaption></figure>
  <h3>Skóra właściwa i naczynia</h3>
  <p>Pod naskórkiem leży skóra właściwa: włókna kolagenu i elastyny, fibroblasty, które je wytwarzają, nerwy, gruczoły i naczynia. Naczynia tworzą dwa poziome sploty: powierzchowny, ok. 1–1,5 mm pod powierzchnią skóry, i głęboki, na granicy z tkanką podskórną. Ze splotu powierzchownego wychodzą pętle naczyń włosowatych do brodawek skóry właściwej, tuż pod naskórek.</p>
  <p><strong>Teleangiektazje</strong> (naczynka) to trwale poszerzone drobne naczynia splotu powierzchownego, widoczne gołym okiem jako czerwone lub sinawe nitki. <strong>Rumień</strong> to zaczerwienienie z poszerzenia wielu drobnych naczyń i zwiększonego przepływu krwi; bywa przejściowy (napadowe czerwienienie się) albo utrwalony. Naczynka są dla IPL dobrym celem, bo leżą płytko i są wypełnione oksyhemoglobiną.</p>
@@ -1460,6 +1478,7 @@ footer p{max-width:70ch}
  <p>Krew w naczyniu pochłania światło głównie w paśmie żółto-zielonym (ok. 540–580 nm) oraz słabiej w bliskiej podczerwieni. Pochłonięta energia zamienia się w ciepło, które ścina białka krwi i uszkadza ścianę naczynia. Organizm usuwa potem uszkodzone naczynko w ciągu kilku tygodni. Splot naczyń, z którego wychodzą drobne naczynka twarzy, leży płytko, ok. 1–1,5 mm pod powierzchnią skóry, więc większość teleangiektazji twarzy jest w zasięgu IPL.</p>
  <p>Grubsze naczynie potrzebuje dłuższego impulsu, bo dłużej oddaje ciepło. Dlatego urządzenia dzielą błysk na podimpulsy z przerwami: naskórek zdąży się schłodzić, a naczynie stopniowo się nagrzewa (szczegóły w module o fizyce). Głębokie, sine naczynia, np. na skrzydełkach nosa albo na nogach, wymagają dłuższej fali i dłuższego impulsu niż drobne, czerwone naczynka policzków.</p>
 
+ <figure class="fig ill"><div class="figrow"><figure><img src="img/naczynie-wlosowate.svg" alt="Naczynie włosowate w przekroju podłużnym ze ścianą z komórek śródbłonka" loading="lazy"><figcaption>Naczynie włosowate: ściana z jednej warstwy komórek śródbłonka</figcaption></figure><figure><img src="img/zyla-zdrowa.svg" alt="Ściana żyły w warstwach" loading="lazy"><figcaption>Żyła: ściana warstwowa, grubsza niż w naczyniu włosowatym</figcaption></figure></div><figcaption>Celem światła jest hemoglobina w krwinkach. Ciepło przechodzi z krwi na ścianę naczynia i ją uszkadza, dlatego cienkie, płytkie naczynka reagują inaczej niż grubsze i głębsze. <span class="credit">Ilustracje: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, pobrane z biblioteki Bioicons; numeracja i opisy po polsku dodane do kursu.</span></figcaption></figure>
  <h3>Jakie zmiany naczyniowe widzisz w gabinecie</h3>
  <div class="tw"><table class="stack"><thead><tr><th>Zmiana</th><th>Jak wygląda</th><th>Co robisz</th></tr></thead><tbody>
   <tr><td>Teleangiektazje twarzy</td><td>cienkie, czerwone lub fioletowe nitki na policzkach, nosie, brodzie</td><td>wskazanie do IPL; najpierw wywiad w kierunku trądziku różowatego</td></tr>
@@ -1740,6 +1759,7 @@ footer p{max-width:70ch}
  </tbody></table></div>
  <p>Przebarwienie pozapalne pojawia się zwykle z opóźnieniem. W chińskim badaniu 675 osób przebarwienia podobne do melasmy wystąpiły w ciągu 3 miesięcy od zabiegu. Takie przebarwienie może ustępować miesiącami. Leczenie miejscowe dobiera lekarz, a podstawą jest ochrona przed słońcem i światłem widzialnym.</p>
 
+ <figure class="fig ill"><div class="figrow"><figure><img src="img/skora-zdrowa.svg" alt="Skóra zdrowa w przekroju" loading="lazy"><figcaption>Skóra zdrowa</figcaption></figure><figure><img src="img/oparzenie-1.svg" alt="Oparzenie pierwszego stopnia: zaczerwienienie naskórka" loading="lazy"><figcaption>I stopień: rumień, ból, tylko naskórek</figcaption></figure><figure><img src="img/oparzenie-2.svg" alt="Oparzenie drugiego stopnia: pęcherz z płynem nad skórą właściwą" loading="lazy"><figcaption>II stopień: pęcherz, uszkodzona też skóra właściwa</figcaption></figure><figure><img src="img/oparzenie-3.svg" alt="Oparzenie trzeciego stopnia: zniszczona skóra do tkanki podskórnej" loading="lazy"><figcaption>III stopień: zniszczenie całej grubości skóry</figcaption></figure></div><figcaption>Głębokość oparzenia decyduje o postępowaniu. Pęcherz oznacza, że ciepło sięgnęło głębiej niż naskórek: nie przebijasz go i kierujesz klientkę do lekarza. <span class="credit">Ilustracje: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, pobrane z biblioteki Bioicons; numeracja i opisy po polsku dodane do kursu.</span></figcaption></figure>
  <h3>SOS: pierwsze minuty</h3>
  <ol>
   <li><strong>Przerwij</strong> zabieg. Nie „kończ pola”.</li>
@@ -1983,6 +2003,7 @@ footer p{max-width:70ch}
  <h3>RésurFX w trzech zdaniach</h3>
  <p>Laser frakcyjny nie podgrzewa całej powierzchni skóry. Tworzy gęstą siatkę wąskich kolumn ściętej (skoagulowanej) tkanki, a skóra między kolumnami zostaje nietknięta i to ona szybko odbudowuje uszkodzone miejsca nowym kolagenem. „Nieablacyjny” znaczy, że tkanka nie jest odparowywana: powierzchnia skóry nad kolumnami pozostaje ciągła, więc gojenie jest krótsze niż po laserach ablacyjnych, ale zwykle potrzeba serii zabiegów. Fizykę omawiamy w następnym module.</p>
 
+ <figure class="fig ill"><img src="img/skora-przekroj.svg" alt="Przekrój skóry z numerami: naskórek, warstwa podstawna, skóra właściwa, tkanka podskórna, mieszek włosowy, gruczoł łojowy, gruczoł potowy, naczynia krwionośne, receptory czuciowe" loading="lazy" width="577" height="556"><figcaption>Budowa skóry: RésurFX celuje w wodę w naskórku (1) i skórze właściwej (3), a nie w melaninę ani włos<ol class="legend"><li>Naskórek, na powierzchni warstwa rogowa</li><li>Warstwa podstawna naskórka z melanocytami, które wytwarzają melaninę</li><li>Skóra właściwa: kolagen, elastyna, naczynia i nerwy</li><li>Tkanka podskórna (tłuszczowa)</li><li>Mieszek włosowy z włosem</li><li>Gruczoł łojowy</li><li>Gruczoł potowy</li><li>Naczynia krwionośne: tętniczki (czerwone) i żyłki (niebieskie)</li><li>Receptory czuciowe i zakończenia nerwowe</li></ol><span class="credit">Ilustracje: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, pobrane z biblioteki Bioicons; numeracja i opisy po polsku dodane do kursu.</span></figcaption></figure>
  <h3>Naskórek: bariera, która ma się szybko zamknąć</h3>
  <p>Naskórek to cienka, wielowarstwowa osłona. W warstwie podstawnej dzielą się keratynocyty i leżą melanocyty; wyżej komórki dojrzewają i spłaszczają się, aż tworzą warstwę rogową, czyli właściwą barierę przed utratą wody i drobnoustrojami. Przy RésurFX naskórek interesuje nas z dwóch powodów:</p>
  <ul>
@@ -2017,6 +2038,7 @@ footer p{max-width:70ch}
  </ul>
  <p>Laser frakcyjny nie „wymienia” blizny na zdrową skórę. Tworzy w niej kontrolowane mikrourazy, po których przebudowa kolagenu może wyrównać powierzchnię, kolor i elastyczność. Dlatego o bliznach mówimy „poprawa”, a nie „usunięcie”.</p>
 
+ <figure class="fig ill"><div class="figrow"><figure><img src="img/fibroblast.svg" alt="Fibroblast, komórka skóry właściwej" loading="lazy"><figcaption>Fibroblast: komórka skóry właściwej, która produkuje kolagen i elastynę</figcaption></figure><figure><img src="img/kolagen.svg" alt="Potrójna helisa kolagenu" loading="lazy" class="tall"><figcaption>Włókno kolagenu: trzy splecione łańcuchy (potrójna helisa)</figcaption></figure></div><figcaption>Po zabiegu fibroblasty pobudzone gojeniem wytwarzają nowy kolagen. Przebudowa trwa miesiącami, dlatego efekt ocenia się po 3–6 miesiącach. <span class="credit">Ilustracje: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, pobrane z biblioteki Bioicons; numeracja i opisy po polsku dodane do kursu.</span></figcaption></figure>
  <h3>Gojenie rany w trzech fazach</h3>
  <p>Gojenie przebiega w fazach, które na siebie zachodzą. Ta oś czasu tłumaczy prawie wszystkie decyzje w serii zabiegów.</p>
  <figure class="fig">
@@ -2562,10 +2584,12 @@ footer p{max-width:70ch}
  <p>W pracy z ciałem zaczynamy od problemu klientki, a dopiero potem dobieramy urządzenie. Żeby robić to świadomie, musisz wiedzieć, w której warstwie leży problem i do której warstwy sięga dana technologia. Ten moduł to mapa: od skóry właściwej, przez tkankę podskórną i powięź, po mięśnie, naczynia chłonne i żyły. Naskórek jest tu dla Ciebie przede wszystkim barierą, przez którą przechodzi energia, i miejscem, w którym najwcześniej zobaczysz przegrzanie albo odmrożenie. Włos nie ma w tym szkoleniu znaczenia.</p>
  <p>Na sali będziesz oglądać i dotykać ciała modelek. Jeśli po tym module potrafisz powiedzieć „ten problem leży w tej warstwie, a ta głowica tam sięga albo nie sięga”, masz dobry punkt wyjścia do planowania terapii.</p>
 
+ <figure class="fig ill"><img src="img/skora-przekroj.svg" alt="Przekrój skóry z numerami: naskórek, warstwa podstawna, skóra właściwa, tkanka podskórna, mieszek włosowy, gruczoł łojowy, gruczoł potowy, naczynia krwionośne, receptory czuciowe" loading="lazy" width="577" height="556"><figcaption>Budowa skóry: w pracy z ciałem najważniejsze są skóra właściwa (3) i tkanka podskórna (4)<ol class="legend"><li>Naskórek, na powierzchni warstwa rogowa</li><li>Warstwa podstawna naskórka z melanocytami, które wytwarzają melaninę</li><li>Skóra właściwa: kolagen, elastyna, naczynia i nerwy</li><li>Tkanka podskórna (tłuszczowa)</li><li>Mieszek włosowy z włosem</li><li>Gruczoł łojowy</li><li>Gruczoł potowy</li><li>Naczynia krwionośne: tętniczki (czerwone) i żyłki (niebieskie)</li><li>Receptory czuciowe i zakończenia nerwowe</li></ol><span class="credit">Ilustracje: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, pobrane z biblioteki Bioicons; numeracja i opisy po polsku dodane do kursu.</span></figcaption></figure>
  <h3>Skóra właściwa: rusztowanie z kolagenu</h3>
  <p>Skóra właściwa to gęsta tkanka łączna: włókna kolagenowe nadają jej wytrzymałość, włókna elastynowe sprężystość, a fibroblasty stale je wytwarzają i przebudowują. Biegną w niej naczynia krwionośne, naczynia chłonne i nerwy. Z wiekiem, po dużej utracie masy ciała i po ciąży skóra cienieje i traci sprężystość: tak powstaje wiotkość, z którą klientki przychodzą najczęściej po RF.</p>
  <p>Technologie cieplne (radiofrekwencja, mikrofale, skupiony ultradźwięk) działają na skórę właściwą dwuetapowo. Najpierw ciepło zmienia strukturę kolagenu, który się obkurcza; potem rusza proces gojenia, w którym fibroblasty budują nowy kolagen i elastynę. Ten mechanizm opisano na podstawie badań histologicznych, mikroskopowych i doświadczeń na tkankach, ale jego dokładny przebieg u człowieka po zabiegach nieinwazyjnych jest słabiej poznany. Dla Ciebie wniosek praktyczny: efekt ujędrnienia narasta tygodniami, a „napięcie” zaraz po zabiegu to w dużej części przekrwienie i obrzęk <span class="v" title="Potwierdzić, po jakim czasie producenci i badania oceniają efekt ujędrnienia (zwykle 1–3 miesiące).">⚠</span>.</p>
 
+ <figure class="fig ill"><div class="figrow"><figure><img src="img/fibroblast.svg" alt="Fibroblast, komórka skóry właściwej" loading="lazy"><figcaption>Fibroblast: komórka skóry właściwej, która produkuje kolagen i elastynę</figcaption></figure><figure><img src="img/kolagen.svg" alt="Potrójna helisa kolagenu" loading="lazy" class="tall"><figcaption>Włókno kolagenu: trzy splecione łańcuchy (potrójna helisa)</figcaption></figure></div><figcaption>Po zabiegu fibroblasty pobudzone gojeniem wytwarzają nowy kolagen. Przebudowa trwa miesiącami, dlatego efekt ocenia się po 3–6 miesiącach. <span class="credit">Ilustracje: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, pobrane z biblioteki Bioicons; numeracja i opisy po polsku dodane do kursu.</span></figcaption></figure>
  <h3>Tkanka podskórna: trzy piętra, nie jedna warstwa „tłuszczu”</h3>
  <p>Pod skórą właściwą leży tkanka podskórna. Badanie anatomiczne ściany brzucha (10 ciał i tomografia 10 osób) opisało w niej trzy piętra:</p>
  <ul>
@@ -2577,6 +2601,7 @@ footer p{max-width:70ch}
  <p>Komórki tłuszczowe (adipocyty) magazynują energię w postaci trójglicerydów. Ile tłuszczu jest w całym ciele, decyduje bilans energii, hormony, sen, leki i geny. Urządzenie może uszkodzić część adipocytów w jednym miejscu (zimnem, ciepłem, skupionym ultradźwiękiem), a organizm usuwa je potem stopniowo przez makrofagi, ale nie zmieni bilansu energii. Dlatego zabieg na „boczki” nie jest odchudzaniem.</p>
  <div class="note"><strong>Tłuszcz trzewny jest poza Twoim zasięgiem</strong><p>Tłuszcz wokół narządów jamy brzusznej leży pod mięśniami brzucha. Żadne urządzenie do ciała nie działa na niego przez skórę w sposób, który dałoby się zmierzyć w gabinecie. Duży, twardy brzuch, w którym trudno chwycić fałdę, to zwykle tłuszcz trzewny: tu pomagają dieta, ruch, sen i leczenie, a nie seria zabiegów.</p></div>
 
+ <figure class="fig ill"><div class="figrow"><figure><img src="img/tkanka-tluszczowa.svg" alt="Bryła tkanki tłuszczowej pod skórą" loading="lazy"><figcaption>Tkanka podskórna: zraziki tłuszczu pod skórą</figcaption></figure><figure><img src="img/adipocyty.svg" alt="Dwie komórki tłuszczowe" loading="lazy"><figcaption>Adipocyty: komórki magazynujące tłuszcz; przy tyciu głównie się powiększają</figcaption></figure></div><figcaption>Zraziki tłuszczu oddzielają przegrody z tkanki łącznej, w których biegną naczynia i nerwy. Układ przegród wyjaśnia, dlaczego cellulit wygląda inaczej u kobiet i u mężczyzn. <span class="credit">Ilustracje: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, pobrane z biblioteki Bioicons; numeracja i opisy po polsku dodane do kursu.</span></figcaption></figure>
  <h3>Przegrody, płeć i cellulit</h3>
  <p>Już w 1978 r. Nürnberger i Müller opisali cellulit jako cechę budowy kobiecej tkanki podskórnej, a nie chorobę. Badania obrazowe i anatomiczne doprecyzowały ten obraz:</p>
  <ul>
@@ -2632,14 +2657,16 @@ footer p{max-width:70ch}
  </svg><figcaption>Schemat, nie w skali. U kobiet przegrody w warstwie powierzchownej częściej biegną prostopadle do skóry, a wysokie zraziki tłuszczu mogą uwypuklać się w stronę skóry właściwej. U mężczyzn zrazików jest więcej, są mniejsze, a przegrody tworzą gęstszą, skośną siatkę. Prawdziwa architektura jest bardziej poplątana niż na rysunku (opracowano na podstawie badań MR i anatomicznych).</figcaption></figure>
  <p>Ta budowa tłumaczy, dlaczego cellulit ma prawie każda dorosła kobieta, także szczupła i wysportowana, i dlaczego zabiegi go poprawiają, ale nie usuwają. Działasz na przegrody, ukrwienie i skórę nad nimi, a nie na „toksyny” czy „zalegającą wodę”.</p>
 
- <h3>Powięź i mięśnie</h3>
+  <h3>Powięź i mięśnie</h3>
  <p>Pod tkanką podskórną leży powięź głęboka, a pod nią mięsień. To cel elektrostymulacji i stymulacji polem magnetycznym (HIFEM): wywołują one skurcze, które mogą poprawić siłę i napięcie mięśnia. Mięsień nie „spala” tłuszczu leżącego nad nim. Gdy klientka po serii ma twardszy brzuch, to zwykle efekt pracy mięśnia, a nie mniejszej warstwy tłuszczu.</p>
  <p>Mięśnie mają też drugą rolę, ważną przy obrzękach: każdy skurcz uciska żyły i naczynia chłonne i przesuwa ich zawartość w stronę serca. To tak zwana pompa mięśniowa, najsilniejsza w łydkach. Klientka, która cały dzień siedzi albo stoi bez ruchu, ma słabszy odpływ i wieczorem „ciężkie nogi”.</p>
 
+ <figure class="fig ill"><img src="img/miesien.svg" alt="Mięsień szkieletowy: pęczek włókien i pojedyncze włókno z miofibrylami" loading="lazy" class="mid"><figcaption>Mięsień szkieletowy: pęczki włókien, a w każdym włóknie miofibryle, które się kurczą. Na nie działa elektrostymulacja i pole magnetyczne. <span class="credit">Ilustracje: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, pobrane z biblioteki Bioicons; numeracja i opisy po polsku dodane do kursu.</span></figcaption></figure>
  <h3>Naczynia chłonne i żyły</h3>
  <p>Naczynia włosowate krwionośne stale wypuszczają do tkanek trochę płynu. Większość wraca do krwi, a resztę zbierają naczynia chłonne i przez węzły chłonne odprowadzają do żył. Przepływ chłonki zależy od ruchu mięśni, oddechu i ucisku z zewnątrz. Na tym opierają się drenaż ręczny, presoterapia i drenujące programy elektrostymulacji.</p>
  <p>Gdy układ chłonny jest uszkodzony albo niewydolny (po usunięciu węzłów chłonnych, po radioterapii, wrodzone wady naczyń chłonnych), powstaje obrzęk chłonny. To przewlekła, postępująca choroba, często mylona z innymi obrzękami. Leczy ją lekarz i wyszkolona fizjoterapeutka, a nie gabinet kosmetyczny. Podobnie z żyłami: żylaki oznaczają niewydolne zastawki, a nagły, jednostronny obrzęk łydki może być zakrzepicą. Szczegóły i decyzje „robię czy odsyłam” są w module o problemach klientek.</p>
 
+ <figure class="fig ill"><div class="figrow"><figure><img src="img/zyla-zdrowa.svg" alt="Zdrowa żyła w przekroju" loading="lazy"><figcaption>Żyła zdrowa</figcaption></figure><figure><img src="img/zyla-zylak.svg" alt="Żylak: poszerzona żyła z niedomykającymi się zastawkami i złogami" loading="lazy"><figcaption>Żylak: poszerzona żyła, zastawki się nie domykają, krew się cofa</figcaption></figure></div><figcaption>Przy żylakach, zakrzepicy i zapaleniu żył zabiegi z uciskiem, ciepłem lub podciśnieniem w tym obszarze są przeciwwskazane albo wymagają zgody lekarza. <span class="credit">Ilustracje: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, pobrane z biblioteki Bioicons; numeracja i opisy po polsku dodane do kursu.</span></figcaption></figure>
  <h3>Mapa: problem, warstwa, technologia</h3>
  <div class="tw"><table class="stack"><thead><tr><th>Problem klientki</th><th>Gdzie leży</th><th>Co tam sięga</th></tr></thead><tbody>
   <tr><td>Wiotka skóra (brzuch, ramiona, uda)</td><td>Skóra właściwa, czasem powięź powierzchowna</td><td>RF, mikrofale, skupiony ultradźwięk; wsparciem jest trening mięśni</td></tr>
@@ -3039,6 +3066,7 @@ footer p{max-width:70ch}
   <li>Planuj przerwy między klientkami i nie układaj kilku zabiegów z ciężkimi głowicami jeden po drugim.</li>
  </ul>
 
+ <figure class="fig ill"><div class="figrow"><figure><img src="img/skora-zdrowa.svg" alt="Skóra zdrowa w przekroju" loading="lazy"><figcaption>Skóra zdrowa</figcaption></figure><figure><img src="img/oparzenie-1.svg" alt="Oparzenie pierwszego stopnia: zaczerwienienie naskórka" loading="lazy"><figcaption>I stopień: rumień, ból, tylko naskórek</figcaption></figure><figure><img src="img/oparzenie-2.svg" alt="Oparzenie drugiego stopnia: pęcherz z płynem nad skórą właściwą" loading="lazy"><figcaption>II stopień: pęcherz, uszkodzona też skóra właściwa</figcaption></figure><figure><img src="img/oparzenie-3.svg" alt="Oparzenie trzeciego stopnia: zniszczona skóra do tkanki podskórnej" loading="lazy"><figcaption>III stopień: zniszczenie całej grubości skóry</figcaption></figure></div><figcaption>Głębokość oparzenia decyduje o postępowaniu. Pęcherz oznacza, że ciepło sięgnęło głębiej niż naskórek: nie przebijasz go i kierujesz klientkę do lekarza. <span class="credit">Ilustracje: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, pobrane z biblioteki Bioicons; numeracja i opisy po polsku dodane do kursu.</span></figcaption></figure>
  <h3>Gdy coś pójdzie nie tak</h3>
  <div class="tw"><table class="stack"><thead><tr><th>Sytuacja</th><th>Co to może być</th><th>Co robisz od razu</th><th>Kiedy lekarz</th></tr></thead><tbody>
   <tr><td>Pieczenie w jednym punkcie, biała lub szara plamka, pęcherz po RF lub mikrofalach</td><td>Oparzenie</td><td>Przerywasz, chłodzisz chłodną (nie lodowatą) wodą, nie przebijasz pęcherzy, jałowy opatrunek, zdjęcie, wpis w kartę</td><td>Pęcherz, duża powierzchnia, narastający ból, objawy zakażenia</td></tr>
@@ -3597,6 +3625,7 @@ footer p{max-width:70ch}
  <p class="meta">17 min czytania</p>
  <p>Wybrałaś trzygodzinne szkolenie z jednego urządzenia. Ten moduł czytają uczestniczki wszystkich pięciu szkoleń sprzętowych (Onda, QMR, Storz, Krio, Endermologia), bo te urządzenia pracują na tych samych warstwach: skórze, tkance podskórnej z przegrodami łącznotkankowymi, naczyniach i chłonce. Różnią się tym, czym działają i na jakiej głębokości. Wspólny jest też rdzeń kwalifikacji. Na sali blok teorii (0:00–1:15) zaczyna się od wskazań i przeciwwskazań, a w quizie po teorii 3 z 10 pytań to pytania krytyczne właśnie z przeciwwskazań.</p>
 
+ <figure class="fig ill"><img src="img/skora-przekroj.svg" alt="Przekrój skóry z numerami: naskórek, warstwa podstawna, skóra właściwa, tkanka podskórna, mieszek włosowy, gruczoł łojowy, gruczoł potowy, naczynia krwionośne, receptory czuciowe" loading="lazy" width="577" height="556"><figcaption>Budowa skóry: urządzenia do ciała działają głównie na skórę właściwą (3) i tkankę podskórną (4)<ol class="legend"><li>Naskórek, na powierzchni warstwa rogowa</li><li>Warstwa podstawna naskórka z melanocytami, które wytwarzają melaninę</li><li>Skóra właściwa: kolagen, elastyna, naczynia i nerwy</li><li>Tkanka podskórna (tłuszczowa)</li><li>Mieszek włosowy z włosem</li><li>Gruczoł łojowy</li><li>Gruczoł potowy</li><li>Naczynia krwionośne: tętniczki (czerwone) i żyłki (niebieskie)</li><li>Receptory czuciowe i zakończenia nerwowe</li></ol><span class="credit">Ilustracje: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, pobrane z biblioteki Bioicons; numeracja i opisy po polsku dodane do kursu.</span></figcaption></figure>
  <h3>Warstwy od naskórka do mięśnia</h3>
  <p><strong>Naskórek</strong> to cienka bariera. W zabiegach na ciało jest ważny przede wszystkim dlatego, że jako pierwszy przyjmuje ciepło, zimno, ucisk i podciśnienie, i to na nim widzisz reakcję: rumień, pęcherz, wybroczynę, bladość. <strong>Skóra właściwa</strong> to kolagen i elastyna wytwarzane przez fibroblasty, a do tego naczynia krwionośne, naczynia chłonne i zakończenia nerwowe. Od jej stanu zależy jędrność i to, czy skóra „nadąży” za zmniejszeniem objętości pod nią.</p>
  <p><strong>Tkanka podskórna</strong> składa się ze zrazików tłuszczowych (skupisk adipocytów) poprzedzielanych <strong>przegrodami łącznotkankowymi</strong>. Przegrody łączą skórę z powięzią powierzchowną jak linki w materacu. Pod powięzią leży głębsza warstwa tłuszczu, a dalej mięsień. Grubość każdej warstwy zmienia się z okolicą ciała, wiekiem i masą ciała. Ta sama głowica na podbrzuszu i na wewnętrznej stronie ramienia trafia więc w inne struktury.</p>
@@ -3635,6 +3664,7 @@ footer p{max-width:70ch}
   </g>
  </svg><figcaption>Schemat przekroju w skali orientacyjnej. Grubość warstw zależy od okolicy, wieku i masy ciała. Linie pokazują głębokość działania głowic Ondy według producenta <span class="v" title="Prowadząca potwierdzi głębokości w instrukcji posiadanej wersji Ondy">⚠</span>.</figcaption></figure>
 
+ <figure class="fig ill"><div class="figrow"><figure><img src="img/tkanka-tluszczowa.svg" alt="Bryła tkanki tłuszczowej pod skórą" loading="lazy"><figcaption>Tkanka podskórna: zraziki tłuszczu pod skórą</figcaption></figure><figure><img src="img/adipocyty.svg" alt="Dwie komórki tłuszczowe" loading="lazy"><figcaption>Adipocyty: komórki magazynujące tłuszcz; przy tyciu głównie się powiększają</figcaption></figure></div><figcaption>Zraziki tłuszczu oddzielają przegrody z tkanki łącznej, w których biegną naczynia i nerwy. Układ przegród wyjaśnia, dlaczego cellulit wygląda inaczej u kobiet i u mężczyzn. <span class="credit">Ilustracje: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, pobrane z biblioteki Bioicons; numeracja i opisy po polsku dodane do kursu.</span></figcaption></figure>
  <h3>Cellulit to budowa tkanki, nie „woda” ani „toksyny”</h3>
  <p>Cellulit dotyczy 80–90% kobiet po okresie dojrzewania, więc większość Twoich klientek zapyta o niego niezależnie od urządzenia. W badaniu na zwłokach (Rudolph i wsp. 2019, 10 kobiet i 10 mężczyzn) u kobiet w warstwie tuż pod skórą było mniej zrazików tłuszczowych niż u mężczyzn (średnio 7,5 wobec 10,1), czyli mniej przegród łączących skórę z powięzią, a zraziki były wyższe. Przegrody kobiet pękały przy mniejszej sile: średnio ok. 23 N wobec ok. 38 N u mężczyzn. W rezonansie magnetycznym (Querleux i wsp. 2002, zespół badawczy L'Oréal) u kobiet z cellulitem tłuszcz głębiej wpuklał się w skórę właściwą, wewnętrzna warstwa tłuszczu była wyraźnie grubsza, a więcej przegród biegło prostopadle do powierzchni skóry. To samo badanie nie potwierdziło za to zwiększonej zawartości wody w tkance tłuszczowej kobiet z cellulitem.</p>
  <p>Przeglądy zgadzają się, że kluczowe są przegrody włókniste, które trzymają skórę w dół, podczas gdy zraziki tłuszczu wypychają ją w górę (Bass i Kaminer 2020). Wynikają z tego trzy rzeczy dla Twojej pracy:</p>
@@ -3648,6 +3678,7 @@ footer p{max-width:70ch}
  <p>W skórze właściwej i tkance podskórnej biegną naczynia włosowate i drobne naczynia chłonne. Chłonka zbiera płyn tkankowy i odprowadza go do węzłów chłonnych (pachwinowych, pachowych, szyjnych). Po każdym zabiegu, który podgrzewa, chłodzi albo mocno uciska tkankę, pojawia się przejściowy obrzęk i zaczerwienienie. To normalna reakcja naczyń i tkanki na bodziec.</p>
  <p>Inaczej jest, gdy obrzęk jest <strong>jednostronny</strong>, narasta i boli, zwłaszcza na łydce. To nie jest „reakcja po zabiegu”, tylko powód, żeby klientka od razu zgłosiła się do lekarza, bo może to być zakrzepica żył głębokich. Obrzęk limfatyczny (np. ramienia po leczeniu raka piersi) to z kolei choroba: prowadzi ją lekarz i fizjoterapeutka, nawet jeśli w terapii używa się urządzenia podobnego do tego w gabinecie kosmetycznym.</p>
 
+ <figure class="fig ill"><div class="figrow"><figure><img src="img/zyla-zdrowa.svg" alt="Zdrowa żyła w przekroju" loading="lazy"><figcaption>Żyła zdrowa</figcaption></figure><figure><img src="img/zyla-zylak.svg" alt="Żylak: poszerzona żyła z niedomykającymi się zastawkami i złogami" loading="lazy"><figcaption>Żylak: poszerzona żyła, zastawki się nie domykają, krew się cofa</figcaption></figure></div><figcaption>Przy żylakach, zakrzepicy i zapaleniu żył zabiegi z uciskiem, ciepłem lub podciśnieniem w tym obszarze są przeciwwskazane albo wymagają zgody lekarza. <span class="credit">Ilustracje: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, pobrane z biblioteki Bioicons; numeracja i opisy po polsku dodane do kursu.</span></figcaption></figure>
  <h3>Twarz to nie małe ciało</h3>
  <p>Na twarzy warstwy są cienkie, a pod nimi leżą nerwy, mięśnie mimiczne, ślinianki i przedziały tłuszczowe, które nadają twarzy kształt. Dlatego producenci mają osobne, mniejsze głowice do twarzy (np. w Ondzie Pro, w LPG głowice Ergolift) albo dopuszczają na twarzy tylko jedną okolicę, najczęściej podbródek. Podbródek pod względem budowy przypomina ciało. W metaanalizie kriolipolizy podbródka (Do i wsp. 2025; 8 badań bez grupy kontrolnej, 206 osób) grubość tłuszczu zmniejszała się średnio o 2,8 mm. Zapamiętaj skalę: milimetry, nie centymetry.</p>
 
@@ -4532,6 +4563,7 @@ footer p{max-width:70ch}
  <div class="wrap">
   <p>Materiał edukacyjny przygotowujący do szkolenia stacjonarnego. Nie zastępuje instrukcji producenta urządzenia ani konsultacji lekarskiej. Szkolenie kończy się zaświadczeniem o ukończeniu i nie nadaje uprawnień zawodowych.</p>
   <p>Organizator: Monta – Andrzej Cyrek. Miejsce szkoleń: ul. Broniewskiego 39, Bielsko-Biała.</p>
+  <p>Ilustracje anatomiczne: Servier Medical Art (smart.servier.com), licencja CC BY 3.0, z biblioteki Bioicons; numeracja i opisy po polsku dodane. <a href="https://safarcyrek-create.github.io/szkolenia/">Wróć do oferty szkoleń</a>.</p>
  </div>
 </footer>
 
