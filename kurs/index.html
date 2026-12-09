@@ -5526,6 +5526,7 @@ const LS="kursPrzygot-v1";
 let st={t:"DEP-P",done:{},tests:{}};
 try{const s=JSON.parse(localStorage.getItem(LS));if(s&&typeof s==="object")st=Object.assign(st,s)}catch(e){}
 if(!TR.some(t=>t[0]===st.t))st.t="DEP-P";
+{const q=(new URLSearchParams(location.search).get("t")||"").toUpperCase();if(TR.some(t=>t[0]===q)){st.t=q;try{localStorage.setItem(LS,JSON.stringify(st))}catch(e){}}}
 delete st.ans;if(!st.tests)st.tests={};if(st.test){delete st.test}
 const save=()=>{try{localStorage.setItem(LS,JSON.stringify(st))}catch(e){}};
 const mods=[...document.querySelectorAll(".mod")];
