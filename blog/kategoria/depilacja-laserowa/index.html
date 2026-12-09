@@ -28,5 +28,41 @@
 <nav class="snav" aria-label="Nawigacja strony"><div class="w"><a class="lg" href="/szkolenia/">Szkolenia<small>kosmetologiczne</small></a><div class="ln"><a href="/szkolenia/#dla-kogo">Dla kogo</a><a href="/szkolenia/#szkolenia">Szkolenia</a><a href="/szkolenia/#cennik">Cennik</a><a href="/szkolenia/kurs/">Kurs online</a><a href="/szkolenia/blog/" aria-current="page">Blog</a><a href="/szkolenia/#zapisy">Zapisy</a><a href="/szkolenia/#certyfikaty">Certyfikaty</a><a href="/szkolenia/#kontakt">Kontakt</a></div></div></nav>
 <div class="w"><nav class="crumbs" aria-label="Okruszki"><ol><li><a href="/szkolenia/">Strona główna</a></li><li><a href="/szkolenia/blog/">Blog</a></li><li aria-current="page">Depilacja laserowa</li></ol></nav><header class="hero"><h1>Depilacja laserowa</h1><p class="lead">Technika, parametry, fototypy, trudne obszary i przypadki z gabinetu. Dla kosmetolożek, które pracują na laserze albo zaczynają.</p><ul class="cats"><li><a href="/szkolenia/blog/">Wszystkie</a></li><li><a href="/szkolenia/blog/kategoria/depilacja-laserowa/" aria-current="page">Depilacja laserowa</a></li><li><a href="/szkolenia/blog/kategoria/ipl-i-resurfx/">IPL i ResurFX</a></li><li><a href="/szkolenia/blog/kategoria/cialo-i-urzadzenia/">Ciało i urządzenia</a></li><li><a href="/szkolenia/blog/kategoria/sprzet-i-serwis/">Sprzęt i serwis</a></li><li><a href="/szkolenia/blog/kategoria/bezpieczenstwo/">Bezpieczeństwo i powikłania</a></li><li><a href="/szkolenia/blog/kategoria/gabinet/">Prowadzenie gabinetu</a></li></ul></header><div class="grid"><p class="empty">Pierwsze artykuły z tej kategorii są w przygotowaniu.</p></div></div>
 <footer><div class="w"><div><b>Blog szkoleniowy</b><br><a href="/szkolenia/blog/kategoria/depilacja-laserowa/">Depilacja laserowa</a> · <a href="/szkolenia/blog/kategoria/ipl-i-resurfx/">IPL i ResurFX</a> · <a href="/szkolenia/blog/kategoria/cialo-i-urzadzenia/">Ciało i urządzenia</a> · <a href="/szkolenia/blog/kategoria/sprzet-i-serwis/">Sprzęt i serwis</a> · <a href="/szkolenia/blog/kategoria/bezpieczenstwo/">Bezpieczeństwo i powikłania</a> · <a href="/szkolenia/blog/kategoria/gabinet/">Prowadzenie gabinetu</a></div><div>ul. Broniewskiego 39, Bielsko-Biała<br>Organizator: Monta - Andrzej Cyrek<br><a href="/szkolenia/">Strona główna</a> · <a href="/szkolenia/blog/feed.xml">RSS</a></div></div></footer>
+<style id="mnav-css">
+.mnav-btn,.mnav-x,.mnav-ov{display:none}
+@media(max-width:900px){
+.mnav{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:light-dark(#f5f6f9,#12151c)!important;color-scheme:light dark}
+.mnav>div{flex-wrap:nowrap!important;padding-block:6px!important;gap:12px!important}
+.mnav-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin-left:auto;border:1px solid light-dark(#d9dde6,#2c3240);border-radius:12px;background:transparent;color:inherit;cursor:pointer;flex:none}
+.mnav-btn svg,.mnav-x svg{width:22px;height:22px}
+.mnav .mnav-list{position:fixed;top:0;right:0;bottom:0;width:min(82vw,320px);height:100dvh;display:flex!important;flex-direction:column;flex-wrap:nowrap!important;gap:0!important;padding:64px 24px 24px;margin:0;background:light-dark(#f5f6f9,#12151c);color:light-dark(#1c2130,#eceef4);box-shadow:-12px 0 40px rgba(0,0,0,.25);transform:translateX(105%);transition:transform .25s ease;z-index:62;overflow-y:auto;visibility:hidden}
+.mnav .mnav-list a{font-size:17px!important;padding:14px 0!important;border-bottom:1px solid light-dark(#d9dde6,#2c3240)}
+.mnav-x{display:inline-flex;position:absolute;top:12px;right:16px;width:44px;height:44px;align-items:center;justify-content:center;border:0;background:transparent;color:inherit;cursor:pointer}
+.mnav-ov{position:fixed;inset:0;background:rgba(10,14,22,.45);z-index:61}
+.mnav-open .mnav .mnav-list{transform:none;visibility:visible}
+.mnav-open .mnav-ov{display:block}
+body.mnav-open{overflow:hidden}
+}
+@media(max-width:900px) and (prefers-reduced-motion:reduce){.mnav .mnav-list{transition:none}}
+</style>
+<script id="mnav-js">
+(function(){
+  var nav=[].find.call(document.querySelectorAll('nav'),function(n){return n.querySelector('.links,.ln')});
+  if(!nav||nav.classList.contains('mnav'))return;
+  var list=nav.querySelector('.links,.ln'),bar=list.parentNode;
+  nav.classList.add('mnav');list.classList.add('mnav-list');list.id=list.id||'mnav-list';
+  var ico='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">';
+  var btn=document.createElement('button');btn.type='button';btn.className='mnav-btn';btn.setAttribute('aria-label','Otwórz menu');btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-controls',list.id);
+  btn.innerHTML=ico+'<path d="M4 7h16M4 12h16M4 17h16"/></svg>';
+  var x=document.createElement('button');x.type='button';x.className='mnav-x';x.setAttribute('aria-label','Zamknij menu');x.innerHTML=ico+'<path d="M6 6l12 12M18 6L6 18"/></svg>';
+  var ov=document.createElement('div');ov.className='mnav-ov';
+  bar.insertBefore(btn,list);list.insertBefore(x,list.firstChild);nav.appendChild(ov);
+  function set(o){document.body.classList.toggle('mnav-open',o);btn.setAttribute('aria-expanded',o?'true':'false');if(o)x.focus();}
+  btn.onclick=function(){set(true)};x.onclick=ov.onclick=function(){set(false);btn.focus()};
+  list.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.body.classList.contains('mnav-open')){set(false);btn.focus()}});
+  matchMedia('(min-width:901px)').addEventListener('change',function(m){if(m.matches)set(false)});
+})();
+</script>
 </body>
 </html>
